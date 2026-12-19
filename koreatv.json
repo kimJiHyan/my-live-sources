@@ -1,0 +1,47 @@
+[
+  {
+    "group": "我的直播",
+    "logo": "",
+    "name": "kbs1",
+    "title": "频道1",
+    "uris": [
+      "https://k227.jk-cdn.com/watch/live.m3u8?video=kbs1_720&sid=inX4ohGw4K0zMYkZ3JJZySRqo1JBhsGvd6lWFYOa&secret=a7e432d298b3056452b15bbee998c5c7&time=1797482900"
+    ]
+  },
+  {
+    "group": "我的直播",
+    "logo": "",
+    "name": "kbs2",
+    "title": "频道2",
+    "uris": [
+      "https://live-th10.myjktv.com/watch/live.m3u8?video=kbs2_720&sid=i8jLIV4KjOUZV28vTOrTqOVUivNNqq0N2noYogyn&secret=377f5d80d0f6e2919ff5fee1b6fd429f&time=1796442410"
+    ]
+  },
+  {
+    "group": "我的直播",
+    "logo": "",
+    "name": "sbs",
+    "title": "频道2",
+    "uris": [
+      "https://live-th10.myjktv.com/watch/live.m3u8?video=sbs_720&sid=L4uMFfLb6E3oMCJZu7BOsdpwuqg8cPWHZkoJWzgP&secret=d3acf5301ab885b099c9adb66811264d&time=1796530160"
+    ]
+  },
+  {
+    "group": "我的直播",
+    "logo": "",
+    "name": "mbc",
+    "title": "频道2",
+    "uris": [
+      "https://live-th10.myjktv.com/watch/live.m3u8?video=mbc_720&sid=MxsGQO400ewBexvMl8XuYkQGplHLAAtfMgjGcEiM&secret=998b6e90db7a0a20970c9931c88a9119&time=1796274090"
+    ]
+      },
+  {
+    "group": "我的直播",
+    "logo": "",
+    "name": "jtbc",
+    "title": "频道2",
+    "uris": [
+      "https://live-th10.myjktv.com/watch/live.m3u8?video=jtbc_720&sid=DG4McQxpqC10bO1qNdkaxn1oVFjdB4KXYH7dXzts&secret=3a17fadab3f77096b51c59294bb6d33c&time=1795496979"
+    ]
+      }
+]

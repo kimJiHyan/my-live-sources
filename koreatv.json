@@ -29,6 +29,15 @@
   {
     "group": "我的直播",
     "logo": "",
+    "name": "KBS1",
+    "title": "频道1",
+    "uris": [
+      "https://tistory1.daumcdn.net/tistory/2120872/skin/images/ovenplayer.html#https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xdHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTc5MTQxOTd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Yz4KRFcTp~SmZGXqrUjE0WEp524gixHt1r3m7lcpcA9L5y-3RF9xRLyApDhpcIx3FUo~BEKFtevan0hUAZCeOlSEc8rr1Y48Dze7l~LPurSliL45EhhNjvPGCHs75zc2d0VX4pQpZrLwq2B2o~2SWlThS-YQnn-WIZhvYhvEY-X8qZtyQ3jaom1tulK1YnAqZIL6PMNkM-~r-0oTto8WdA~P0JtjTD72oi2nwx6XAj~stjkpZhJRP-JEPdWYYpECasCuh7NRjtzL28R7olzbEFnZEPBJEMCJR1451sUYX3HiYgkHHyp4erGwvhd7d3XffDbAmcT65UGLJajED~MK5Q__"
+    ]
+  },
+  {
+    "group": "我的直播",
+    "logo": "",
     "name": "kbs1",
     "title": "频道1",
     "uris": [

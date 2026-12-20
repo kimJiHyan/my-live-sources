@@ -64,7 +64,16 @@
   {
     "group": "我的直播",
     "logo": "",
-    "name": "kbs1",
+    "name": "MBN",
+    "title": "频道1",
+    "uris": [
+      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzgzMDM0M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=RBe6mL1d1HZPmsTs8~NzqI2ayGlrVwKH1PAJrge7dmyj-Yk6QXHUycSUrAWXgs4h4o3YVRA0EjcGZhiBO7GHyax9miMfpyCeta9n6aMwo9r6eGUZzt1-SrbxBry9rbVU5F8XYsqZp3q9fOK7rwKMsY8n~QanA24KM9JOLsS1Tj8_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
+    ]
+  },
+  {
+    "group": "我的直播",
+    "logo": "",
+    "name": "KBS1",
     "title": "频道1",
     "uris": [
       "https://k227.jk-cdn.com/watch/live.m3u8?video=kbs1_720&sid=inX4ohGw4K0zMYkZ3JJZySRqo1JBhsGvd6lWFYOa&secret=a7e432d298b3056452b15bbee998c5c7&time=1797482900"
@@ -73,7 +82,7 @@
   {
     "group": "我的直播",
     "logo": "",
-    "name": "kbs2",
+    "name": "KBS2",
     "title": "频道2",
     "uris": [
       "https://live-th10.myjktv.com/watch/live.m3u8?video=kbs2_720&sid=i8jLIV4KjOUZV28vTOrTqOVUivNNqq0N2noYogyn&secret=377f5d80d0f6e2919ff5fee1b6fd429f&time=1796442410"
@@ -82,7 +91,7 @@
   {
     "group": "我的直播",
     "logo": "",
-    "name": "sbs",
+    "name": "SBS",
     "title": "频道2",
     "uris": [
       "https://live-th10.myjktv.com/watch/live.m3u8?video=sbs_720&sid=L4uMFfLb6E3oMCJZu7BOsdpwuqg8cPWHZkoJWzgP&secret=d3acf5301ab885b099c9adb66811264d&time=1796530160"
@@ -91,7 +100,7 @@
   {
     "group": "我的直播",
     "logo": "",
-    "name": "mbc",
+    "name": "MBC",
     "title": "频道2",
     "uris": [
       "https://live-th10.myjktv.com/watch/live.m3u8?video=mbc_720&sid=MxsGQO400ewBexvMl8XuYkQGplHLAAtfMgjGcEiM&secret=998b6e90db7a0a20970c9931c88a9119&time=1796274090"
@@ -100,7 +109,7 @@
   {
     "group": "我的直播",
     "logo": "",
-    "name": "jtbc",
+    "name": "JTBC",
     "title": "频道2",
     "uris": [
       "https://live-th10.myjktv.com/watch/live.m3u8?video=jtbc_720&sid=DG4McQxpqC10bO1qNdkaxn1oVFjdB4KXYH7dXzts&secret=3a17fadab3f77096b51c59294bb6d33c&time=1795496979"

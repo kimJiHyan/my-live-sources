@@ -73,6 +73,15 @@
   {
     "group": "我的直播",
     "logo": "",
+    "name": "인간극장",
+    "title": "频道1",
+    "uris": [
+      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod9.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkxNzIyOH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AFHSe1Ds5x1jGB5w8MvGlx7GhR9HvITUTs0OFNGVnVfROnjBUhnQwqisgyD8EukmPVKvuzWwDKrwNiGFfZstXG~4bDmpeV-uxTSPSJBX9h6gGU1gU3fxMsJvIcrZ1EGu0efOVaXU6U2XZTcvTsd3zbRSEPS5kz-Ta-yUXeQ0vG8vJ8XQuLHRnZJULAYvdCQ13SPUBUfCQVz3BlpxmEnJXmm5Wy1mo2c0cW4Fjpw5~~ZMjkb3aQal0G5a1dzv3DGp8KQ0y4E85CdiKictY7gZD-FFlYAcvn3~VD5LMwxU~Cb0vS62lOGloY~s9Z1rlfC4OxmCxTyQ2JkovxkuEePYXA__"
+    ]
+  },
+  {
+    "group": "我的直播",
+    "logo": "",
     "name": "KBS1",
     "title": "频道1",
     "uris": [

@@ -1,1 +1,128 @@
-
+[
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "JTBC",
+    "title": "JTBC",
+    "uris": [
+      "https://jtbclive-cdn.jtbc.co.kr/newsapp/newsapp2500.stream/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHAqOi8vanRiY2xpdmUtY2RuLmp0YmMuY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzc4MjQxNn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=gRbWrNfw2OG7Wv~ldEMOWfb7X7Me1zNlL5pueiVNvgnaXhlokIaC5NlE0etMC1pwIRE8m0myi8ozvSM2JpRY5X22EGOUd~Z3A-mxC4cKe36OBNoDC~9vQRj6zuUW8kDwIkxpUExWHUIbAW5i6LmtfINVsI64Xqi9sqxd0NiqiZ8_&Key-Pair-Id=pub_jtbclive-cdn.jtbc.co.kr"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "SBS",
+    "title": "SBS",
+    "uris": [
+      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NDY5MjQsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImY1MjUwN2EyLTZmZmEtNDgxMy05ZjUwLTYxMjYxNmIwZTg3OSIsImlhdCI6MTc5NzczOTcyNH0.2o01jeHs2eGIu680VT0uuZQJRFbue7BuDUfHu74_4fM"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "MBC",
+    "title": "MBC",
+    "uris": [
+      "https://live.imnews.imbc.com/imnews/_definst_/live2.stream/playlist.m3u8?e=1797748040&h=bb2b9cb13f7a53878b26f6420843a62f"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "KBS뉴스",
+    "title": "KBS뉴스",
+    "uris": [
+      "https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3OTE0NTU0fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=dK9LksPZjW0ERohIEdBv1GljH-cTdCxcYNTZHWOrm0qQx85a53hf9~OKxFjbBnay9D21le~PhsPLyqUfVk5HlXrRkeFG37TLD37tvaiC4WgLOswoakUJNVrNJYy6-GChBvczvZn7pAiAYJYr9ZyzitEXK~A~bM35z99T6L42XQAp6IbxlwivPg7WLBwE5HLSy~mFf6ZLfG-XhpN9hNBCaXSB3AgVmVpiA3Jigm33H2-hPgFp79T9xNrJ-gZ8RXkzSkT8pKTMPxH-w3iOlIdOL1ltbJrk7b8SNmOWYbIWD12T2z7IA-nRVewbA3NyXggueAlgQAAVq58tYz46N9rkCw__"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "TVN",
+    "title": "TVN",
+    "uris": [
+      "https://tving-live-o2-skcdn.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3NzgyMjg3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=TVoVqot2tIMmpPlxEindDuH1LZDFRZJ~WPs35ZkPfwKXAgsiBhxqcp1X8FocpN8Bz0aQ7ROycoGIZ2Vr0G4c9MZIPFtAK1woxfUzquI3WwZmYx0rJsXUkPUMJtX~1ylN3F6pygT~gE6-AxVxyaS3XbvckfIxLDePhAIz-nWu3c8jqN4d6-~xzkupqSqDK508725KlxxQF49QKd1PmyW3txmgzHXhBJ0~zJ0MsatBKsz0t3AZwCk9ueJsmMPqwSHdc0T3dEKssZ9XeSsM8l4g5nHi8U2RrhhEYoosHQi0gjQreutsf2ZZqhPXUCPgk7gUECF355suoO2btJAAc4micw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "채널A",
+    "title": "채널A",
+    "uris": [
+      "https://channelaid3.ichannela.com/atv3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwYXRoIjoiL2F0djMiLCJleHAiOjE3OTc4MTEyMTZ9.IVvN-kAP2kIKtbLp3t9Azfi3_2ixUt2xN-NbNvEBYuw"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "TV조선",
+    "title": "TV조선",
+    "uris": [
+      "https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_53_245B29EC.m3u8"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "MBN",
+    "title": "MBN",
+    "uris": [
+      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzgzMDM0M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=RBe6mL1d1HZPmsTs8~NzqI2ayGlrVwKH1PAJrge7dmyj-Yk6QXHUycSUrAWXgs4h4o3YVRA0EjcGZhiBO7GHyax9miMfpyCeta9n6aMwo9r6eGUZzt1-SrbxBry9rbVU5F8XYsqZp3q9fOK7rwKMsY8n~QanA24KM9JOLsS1Tj8_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "인간극장",
+    "title": "인간극장",
+    "uris": [
+      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod9.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkxNzIyOH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AFHSe1Ds5x1jGB5w8MvGlx7GhR9HvITUTs0OFNGVnVfROnjBUhnQwqisgyD8EukmPVKvuzWwDKrwNiGFfZstXG~4bDmpeV-uxTSPSJBX9h6gGU1gU3fxMsJvIcrZ1EGu0efOVaXU6U2XZTcvTsd3zbRSEPS5kz-Ta-yUXeQ0vG8vJ8XQuLHRnZJULAYvdCQ13SPUBUfCQVz3BlpxmEnJXmm5Wy1mo2c0cW4Fjpw5~~ZMjkb3aQal0G5a1dzv3DGp8KQ0y4E85CdiKictY7gZD-FFlYAcvn3~VD5LMwxU~Cb0vS62lOGloY~s9Z1rlfC4OxmCxTyQ2JkovxkuEePYXA__"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "KBS1",
+    "title": "KBS1",
+    "uris": [
+      "https://k227.jk-cdn.com/watch/live.m3u8?video=kbs1_720&sid=inX4ohGw4K0zMYkZ3JJZySRqo1JBhsGvd6lWFYOa&secret=a7e432d298b3056452b15bbee998c5c7&time=1797482900"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "KBS2",
+    "title": "KBS2",
+    "uris": [
+      "https://live-th10.myjktv.com/watch/live.m3u8?video=kbs2_720&sid=i8jLIV4KjOUZV28vTOrTqOVUivNNqq0N2noYogyn&secret=377f5d80d0f6e2919ff5fee1b6fd429f&time=1796442410"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "SBS",
+    "title": "SBS",
+    "uris": [
+      "https://live-th10.myjktv.com/watch/live.m3u8?video=sbs_720&sid=L4uMFfLb6E3oMCJZu7BOsdpwuqg8cPWHZkoJWzgP&secret=d3acf5301ab885b099c9adb66811264d&time=1796530160"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "MBC",
+    "title": "MBC",
+    "uris": [
+      "https://live-th10.myjktv.com/watch/live.m3u8?video=mbc_720&sid=MxsGQO400ewBexvMl8XuYkQGplHLAAtfMgjGcEiM&secret=998b6e90db7a0a20970c9931c88a9119&time=1796274090"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "JTBC",
+    "title": "JTBC",
+    "uris": [
+      "https://live-th10.myjktv.com/watch/live.m3u8?video=jtbc_720&sid=DG4McQxpqC10bO1qNdkaxn1oVFjdB4KXYH7dXzts&secret=3a17fadab3f77096b51c59294bb6d33c&time=1795496979"
+    ]
+  }
+]

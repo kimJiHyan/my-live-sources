@@ -38,6 +38,15 @@
   {
     "group": "我的直播",
     "logo": "",
+    "name": "TVN",
+    "title": "频道1",
+    "uris": [
+      "https://tving-live-o2-skcdn.tving.com/o2/v1/019d66a3e87f153d786553381d0df/019d66a48657153d786553381d0e2/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly90dmluZy1saXZlLW8yLXNrY2RuLnR2aW5nLmNvbS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3NzgyMjg3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=TVoVqot2tIMmpPlxEindDuH1LZDFRZJ~WPs35ZkPfwKXAgsiBhxqcp1X8FocpN8Bz0aQ7ROycoGIZ2Vr0G4c9MZIPFtAK1woxfUzquI3WwZmYx0rJsXUkPUMJtX~1ylN3F6pygT~gE6-AxVxyaS3XbvckfIxLDePhAIz-nWu3c8jqN4d6-~xzkupqSqDK508725KlxxQF49QKd1PmyW3txmgzHXhBJ0~zJ0MsatBKsz0t3AZwCk9ueJsmMPqwSHdc0T3dEKssZ9XeSsM8l4g5nHi8U2RrhhEYoosHQi0gjQreutsf2ZZqhPXUCPgk7gUECF355suoO2btJAAc4micw__&Key-Pair-Id=APKAIXCIJCFRGOUEZDWA"
+    ]
+  },
+  {
+    "group": "我的直播",
+    "logo": "",
     "name": "KBS1",
     "title": "频道1",
     "uris": [

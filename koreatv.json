@@ -1,4 +1,31 @@
 [
+    {
+    "group": "我的直播",
+    "logo": "",
+    "name": "JTBC",
+    "title": "频道1",
+    "uris": [
+      "https://jtbclive-cdn.jtbc.co.kr/newsapp/newsapp2500.stream/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHAqOi8vanRiY2xpdmUtY2RuLmp0YmMuY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzc4MjQxNn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=gRbWrNfw2OG7Wv~ldEMOWfb7X7Me1zNlL5pueiVNvgnaXhlokIaC5NlE0etMC1pwIRE8m0myi8ozvSM2JpRY5X22EGOUd~Z3A-mxC4cKe36OBNoDC~9vQRj6zuUW8kDwIkxpUExWHUIbAW5i6LmtfINVsI64Xqi9sqxd0NiqiZ8_&Key-Pair-Id=pub_jtbclive-cdn.jtbc.co.kr"
+    ]
+  },
+   {
+    "group": "我的直播",
+    "logo": "",
+    "name": "SBS",
+    "title": "频道1",
+    "uris": [
+      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc3NDY5MjQsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImY1MjUwN2EyLTZmZmEtNDgxMy05ZjUwLTYxMjYxNmIwZTg3OSIsImlhdCI6MTc5NzczOTcyNH0.2o01jeHs2eGIu680VT0uuZQJRFbue7BuDUfHu74_4fM"
+    ]
+  },
+   {
+    "group": "我的直播",
+    "logo": "",
+    "name": "MBC",
+    "title": "频道1",
+    "uris": [
+      "https://live.imnews.imbc.com/imnews/_definst_/live2.stream/playlist.m3u8?e=1797748040&h=bb2b9cb13f7a53878b26f6420843a62f"
+    ]
+  },
   {
     "group": "我的直播",
     "logo": "",

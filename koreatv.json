@@ -2,10 +2,19 @@
   {
     "group": "생방송 TV",
     "logo": "",
+    "name": "KBS뉴스",
+    "title": "KBS뉴스",
+    "uris": [
+      "https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3OTE0NTU0fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=dK9LksPZjW0ERohIEdBv1GljH-cTdCxcYNTZHWOrm0qQx85a53hf9~OKxFjbBnay9D21le~PhsPLyqUfVk5HlXrRkeFG37TLD37tvaiC4WgLOswoakUJNVrNJYy6-GChBvczvZn7pAiAYJYr9ZyzitEXK~A~bM35z99T6L42XQAp6IbxlwivPg7WLBwE5HLSy~mFf6ZLfG-XhpN9hNBCaXSB3AgVmVpiA3Jigm33H2-hPgFp79T9xNrJ-gZ8RXkzSkT8pKTMPxH-w3iOlIdOL1ltbJrk7b8SNmOWYbIWD12T2z7IA-nRVewbA3NyXggueAlgQAAVq58tYz46N9rkCw__"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
     "name": "JTBC",
     "title": "JTBC",
     "uris": [
-      "https://jtbclive-cdn.jtbc.co.kr/newsapp/newsapp2500.stream/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHAqOi8vanRiY2xpdmUtY2RuLmp0YmMuY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzc4MjQxNn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=gRbWrNfw2OG7Wv~ldEMOWfb7X7Me1zNlL5pueiVNvgnaXhlokIaC5NlE0etMC1pwIRE8m0myi8ozvSM2JpRY5X22EGOUd~Z3A-mxC4cKe36OBNoDC~9vQRj6zuUW8kDwIkxpUExWHUIbAW5i6LmtfINVsI64Xqi9sqxd0NiqiZ8_&Key-Pair-Id=pub_jtbclive-cdn.jtbc.co.kr"
+      "https://jtbclive-cdn.jtbc.co.kr/newsapp/newsapp2500.stream/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHAqOi8vanRiY2xpdmUtY2RuLmp0YmMuY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Nzg0NjgwMn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=XDV8mlRd8o7KJ7gCQ7jNGB06r9ybqUmvdlz8iJNwekUMhXk8Xkey5hY8g7ARZUjFxOgO4nQ5T4vsxhdZNyDj5dzk-Fb5~cGkBLgf~MJNs~QJ4zGf91IdOFhp0xBdAsk8k1vUnPPVYaU5nT5-Sxc~oBF0O6pzfWPqZigw8t-rDGY_&Key-Pair-Id=pub_jtbclive-cdn.jtbc.co.kr"
     ]
   },
   {
@@ -24,15 +33,6 @@
     "title": "MBC",
     "uris": [
       "https://live.imnews.imbc.com/imnews/_definst_/live2.stream/playlist.m3u8?e=1797769366&h=5064c5dc499143f9b6954e7f66e91264"
-    ]
-  },
-  {
-    "group": "생방송 TV",
-    "logo": "",
-    "name": "KBS뉴스",
-    "title": "KBS뉴스",
-    "uris": [
-      "https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3OTE0NTU0fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=dK9LksPZjW0ERohIEdBv1GljH-cTdCxcYNTZHWOrm0qQx85a53hf9~OKxFjbBnay9D21le~PhsPLyqUfVk5HlXrRkeFG37TLD37tvaiC4WgLOswoakUJNVrNJYy6-GChBvczvZn7pAiAYJYr9ZyzitEXK~A~bM35z99T6L42XQAp6IbxlwivPg7WLBwE5HLSy~mFf6ZLfG-XhpN9hNBCaXSB3AgVmVpiA3Jigm33H2-hPgFp79T9xNrJ-gZ8RXkzSkT8pKTMPxH-w3iOlIdOL1ltbJrk7b8SNmOWYbIWD12T2z7IA-nRVewbA3NyXggueAlgQAAVq58tYz46N9rkCw__"
     ]
   },
   {

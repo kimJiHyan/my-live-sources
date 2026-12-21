@@ -101,19 +101,19 @@
     {
     "group": "생방송 TV",
     "logo": "",
-    "name": "EBS1",
-    "title": "EBS1",
+    "name": "조선중앙텔레비죤",
+    "title": "조선중앙텔레비죤",
     "uris": [
-      "http://141.164.53.195/live/get_channel.php?channel=ebs1"
+      "https://live.koryocdn.org/kctv/index.m3u8"
     ]
   },
   {
     "group": "생방송 TV",
     "logo": "",
-    "name": "EBS2",
-    "title": "EBS2",
+    "name": "조선중앙텔레비죤2",
+    "title": "조선중앙텔레비죤2",
     "uris": [
-      "https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8"
+      "https://stream.intchoson.com/kctv/index.m3u8"
     ]
   },
   {

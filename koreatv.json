@@ -41,7 +41,7 @@
     "name": "KBS2",
     "title": "KBS2",
     "uris": [
-      "https://live-th10.myjktv.com/watch/live.m3u8?video=kbs2_720&sid=i8jLIV4KjOUZV28vTOrTqOVUivNNqq0N2noYogyn&secret=377f5d80d0f6e2919ff5fee1b6fd429f&time=1796442410"
+      "http://43.164.132.11/kakaotv/get_channel.php?channel=kbs2"
     ]
   },
   {
@@ -98,13 +98,31 @@
       "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod9.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkxNzIyOH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AFHSe1Ds5x1jGB5w8MvGlx7GhR9HvITUTs0OFNGVnVfROnjBUhnQwqisgyD8EukmPVKvuzWwDKrwNiGFfZstXG~4bDmpeV-uxTSPSJBX9h6gGU1gU3fxMsJvIcrZ1EGu0efOVaXU6U2XZTcvTsd3zbRSEPS5kz-Ta-yUXeQ0vG8vJ8XQuLHRnZJULAYvdCQ13SPUBUfCQVz3BlpxmEnJXmm5Wy1mo2c0cW4Fjpw5~~ZMjkb3aQal0G5a1dzv3DGp8KQ0y4E85CdiKictY7gZD-FFlYAcvn3~VD5LMwxU~Cb0vS62lOGloY~s9Z1rlfC4OxmCxTyQ2JkovxkuEePYXA__"
     ]
   },
+    {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "EBS1",
+    "title": "EBS1",
+    "uris": [
+      "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "EBS2",
+    "title": "EBS2",
+    "uris": [
+      "https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8"
+    ]
+  },
   {
     "group": "생방송 TV",
     "logo": "",
     "name": "SBS",
     "title": "SBS",
     "uris": [
-      "https://live-th10.myjktv.com/watch/live.m3u8?video=sbs_720&sid=L4uMFfLb6E3oMCJZu7BOsdpwuqg8cPWHZkoJWzgP&secret=d3acf5301ab885b099c9adb66811264d&time=1796530160"
+      "http://43.164.132.11/kakaotv/get_channel.php?channel=sbs"
     ]
   },
   {
@@ -113,7 +131,7 @@
     "name": "MBC",
     "title": "MBC",
     "uris": [
-      "https://live-th10.myjktv.com/watch/live.m3u8?video=mbc_720&sid=MxsGQO400ewBexvMl8XuYkQGplHLAAtfMgjGcEiM&secret=998b6e90db7a0a20970c9931c88a9119&time=1796274090"
+      "http://43.164.132.11/kakaotv/get_channel.php?channel=mbc"
     ]
   },
   {
@@ -122,7 +140,7 @@
     "name": "JTBC",
     "title": "JTBC",
     "uris": [
-      "https://live-th10.myjktv.com/watch/live.m3u8?video=jtbc_720&sid=DG4McQxpqC10bO1qNdkaxn1oVFjdB4KXYH7dXzts&secret=3a17fadab3f77096b51c59294bb6d33c&time=1795496979"
+      "https://tving-live-o2-xcdn.tving.com/o2/v1/019db87e92691eb80e7942932b5bd/019db87f02501eb80e7942932b5c0/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0dmluZy5jb20iLCJleHAiOjE3OTc4ODc2NDgsInBhdGgiOiIvbzIifQ.KdYDpLf1yfOx4Q_CxZe8oaHPdifCio_0435Uil_4MeU"
     ]
   }
 ]

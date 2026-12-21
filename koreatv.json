@@ -8,6 +8,42 @@
       "https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk3OTE0NTU0fX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=dK9LksPZjW0ERohIEdBv1GljH-cTdCxcYNTZHWOrm0qQx85a53hf9~OKxFjbBnay9D21le~PhsPLyqUfVk5HlXrRkeFG37TLD37tvaiC4WgLOswoakUJNVrNJYy6-GChBvczvZn7pAiAYJYr9ZyzitEXK~A~bM35z99T6L42XQAp6IbxlwivPg7WLBwE5HLSy~mFf6ZLfG-XhpN9hNBCaXSB3AgVmVpiA3Jigm33H2-hPgFp79T9xNrJ-gZ8RXkzSkT8pKTMPxH-w3iOlIdOL1ltbJrk7b8SNmOWYbIWD12T2z7IA-nRVewbA3NyXggueAlgQAAVq58tYz46N9rkCw__"
     ]
   },
+    {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "TV조선",
+    "title": "TV조선",
+    "uris": [
+      "https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_53_245B29EC.m3u8"
+    ]
+  },
+    {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "MBN",
+    "title": "MBN",
+    "uris": [
+      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzgzMDM0M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=RBe6mL1d1HZPmsTs8~NzqI2ayGlrVwKH1PAJrge7dmyj-Yk6QXHUycSUrAWXgs4h4o3YVRA0EjcGZhiBO7GHyax9miMfpyCeta9n6aMwo9r6eGUZzt1-SrbxBry9rbVU5F8XYsqZp3q9fOK7rwKMsY8n~QanA24KM9JOLsS1Tj8_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
+    ]
+  },
+    {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "KBS1",
+    "title": "KBS1",
+    "uris": [
+      "https://k227.jk-cdn.com/watch/live.m3u8?video=kbs1_720&sid=inX4ohGw4K0zMYkZ3JJZySRqo1JBhsGvd6lWFYOa&secret=a7e432d298b3056452b15bbee998c5c7&time=1797482900"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "KBS2",
+    "title": "KBS2",
+    "uris": [
+      "https://live-th10.myjktv.com/watch/live.m3u8?video=kbs2_720&sid=i8jLIV4KjOUZV28vTOrTqOVUivNNqq0N2noYogyn&secret=377f5d80d0f6e2919ff5fee1b6fd429f&time=1796442410"
+    ]
+  },
   {
     "group": "생방송 TV",
     "logo": "",
@@ -56,46 +92,10 @@
   {
     "group": "생방송 TV",
     "logo": "",
-    "name": "TV조선",
-    "title": "TV조선",
-    "uris": [
-      "https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_53_245B29EC.m3u8"
-    ]
-  },
-  {
-    "group": "생방송 TV",
-    "logo": "",
-    "name": "MBN",
-    "title": "MBN",
-    "uris": [
-      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzgzMDM0M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=RBe6mL1d1HZPmsTs8~NzqI2ayGlrVwKH1PAJrge7dmyj-Yk6QXHUycSUrAWXgs4h4o3YVRA0EjcGZhiBO7GHyax9miMfpyCeta9n6aMwo9r6eGUZzt1-SrbxBry9rbVU5F8XYsqZp3q9fOK7rwKMsY8n~QanA24KM9JOLsS1Tj8_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
-    ]
-  },
-  {
-    "group": "생방송 TV",
-    "logo": "",
     "name": "인간극장",
     "title": "인간극장",
     "uris": [
       "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod9.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkxNzIyOH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=AFHSe1Ds5x1jGB5w8MvGlx7GhR9HvITUTs0OFNGVnVfROnjBUhnQwqisgyD8EukmPVKvuzWwDKrwNiGFfZstXG~4bDmpeV-uxTSPSJBX9h6gGU1gU3fxMsJvIcrZ1EGu0efOVaXU6U2XZTcvTsd3zbRSEPS5kz-Ta-yUXeQ0vG8vJ8XQuLHRnZJULAYvdCQ13SPUBUfCQVz3BlpxmEnJXmm5Wy1mo2c0cW4Fjpw5~~ZMjkb3aQal0G5a1dzv3DGp8KQ0y4E85CdiKictY7gZD-FFlYAcvn3~VD5LMwxU~Cb0vS62lOGloY~s9Z1rlfC4OxmCxTyQ2JkovxkuEePYXA__"
-    ]
-  },
-  {
-    "group": "생방송 TV",
-    "logo": "",
-    "name": "KBS1",
-    "title": "KBS1",
-    "uris": [
-      "https://k227.jk-cdn.com/watch/live.m3u8?video=kbs1_720&sid=inX4ohGw4K0zMYkZ3JJZySRqo1JBhsGvd6lWFYOa&secret=a7e432d298b3056452b15bbee998c5c7&time=1797482900"
-    ]
-  },
-  {
-    "group": "생방송 TV",
-    "logo": "",
-    "name": "KBS2",
-    "title": "KBS2",
-    "uris": [
-      "https://live-th10.myjktv.com/watch/live.m3u8?video=kbs2_720&sid=i8jLIV4KjOUZV28vTOrTqOVUivNNqq0N2noYogyn&secret=377f5d80d0f6e2919ff5fee1b6fd429f&time=1796442410"
     ]
   },
   {

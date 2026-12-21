@@ -83,10 +83,10 @@
   {
     "group": "생방송 TV",
     "logo": "",
-    "name": "TVN.",
-    "title": "TVN.",
+    "name": "KBS뮤직.",
+    "title": "KBS뮤직.",
     "uris": [
-      "https://ok.ru/videoembed/15770643472114"
+      "https://tistory1.daumcdn.net/tistory/2864460/skin/images/CATV_74_2666F0B6.m3u8"
     ]
   },
   {
@@ -159,6 +159,15 @@
     "title": "1박2일.",
     "uris": [
       "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod6.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAwMDg0OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=EG-4Uyb0VDnenU7OxaaKXz1a2pe23G7tBTXfxg3q3KF6GQUYKijm~MGuRdrutqw0D54XUMqu5xGlX7qOd2CFL3R~CYVs69FBCbry9-XtvfX9qw~YF~ZPn1SEV12OUq~PAPJpqIo7XRhmO37WVgmOJIxxbMJHqcmE8g3HafTd3xStgfZ8kNa9GPwBv~r86qk8Ah15V9TpdC3uwDBQAnAyreYCNe7PYOskDXSMbd9W6gBa9Yiu4lMxNGW-7Qbl68waGawlYQFnBNIgAOM3-0mgM~hXuDg4-uDlxZr73ihJsEkXa4RW6NVb7mOtDeb1El2JKfrN7so0BokXEOAVppY72g__"
+    ]
+  },
+    {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "동물농장.",
+    "title": "동물농장.",
+    "uris": [
+      "https://24tv.sbs.co.kr/wavve1/S150.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc4MzY0NjIsInBhdGgiOiIvUzE1MC5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjEyNmJmMmJkLTQ2OTYtNDAyYy1iYWVkLWQyN2I3NDUxMjNjMyIsImlhdCI6MTc5NzgyOTI2Mn0.kBTXO-bpK-0eU9S52wiZr8F9Wb9LtN7tya4lmjS-_RM"
     ]
   },
   {

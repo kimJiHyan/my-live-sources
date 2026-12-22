@@ -1,49 +1,4 @@
 [
-  {
-    "group": "생방송 TV",
-    "logo": "",
-    "name": "KBS뉴스.",
-    "title": "KBS뉴스.",
-    "uris": [
-      "https://skbcdn-aws-live.cdn.wavve.com/live/4Y/0000000K38/AVC/SD_1M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEszOC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDIwNTA0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=iQdZW2r~NZwXmA-VNur8sZ8zqR8M093a7TMnpVcAeTrCOYLTTFH89GdOxgaHEj~k7KmIh6mT-4tVTQFZfMsCHN827-RL8jJoxdorfLWpdqCYivy56MZ~oUPYZVh6Pg5KhUbl7HPf2RQbNrEkP~Sm1~LfwG3aT~F849jMjjXc2vk_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
-    ]
-  },
-  {
-    "group": "생방송 TV",
-    "logo": "",
-    "name": "YTN.",
-    "title": "YTN.",
-    "uris": [
-      "https://raw.githubusercontent.com/kimJiHyan/my-live-sources/main/TVING-test.m3u8"
-    ]
-  },
-  {
-    "group": "생방송 TV",
-    "logo": "",
-    "name": "연합뉴스TV.",
-    "title": "연합뉴스TV.",
-    "uris": [
-      "https://lgucdn-aws-live.cdn.wavve.com/live/60/0000000Y01/AVC/SD_1M/TS/KO/221026000000/live.m3u8?seek=0&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKmxndWNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjAvMDAwMDAwMFkwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDA4MTM2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=sIo0~iaaiIFX85UrecdQ0nCdyM92h7FoMA2q8ZEsYAQMbX6Y8RhcbowG2VQ~RbUCcQ~e47D-D54nGKRO~4jS7cOsOQ6YBCtImUdzdb3rE6ZkMZe6sj3a06BYeDsMUGpegVftecpY6y7vK5n075E5f3ExJQk24d2fFktnQA-otjVs8ckVcUTqru01AHk1YR09lXiGdSFv32soFRqYT0q00m4VCPADNmJd-4KJNoGi3eZlrjl~dU~z5fAGGbzatidkVAffuhG3MpgsOqwBnq-LdNk5pWkUs-oevofILYVzgHKKGuckErq~cpWTsFW3fqmHh7X-SvKnYC9O~Zc7yNUN3Q__&Key-Pair-Id=pub_wavve.lgucdn.com"
-    ]
-  },
-    {
-    "group": "생방송 TV",
-    "logo": "",
-    "name": "TV조선.",
-    "title": "TV조선.",
-    "uris": [
-      "https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_53_245B29EC.m3u8"
-    ]
-  },
-    {
-    "group": "생방송 TV",
-    "logo": "",
-    "name": "MBN.",
-    "title": "MBN.",
-    "uris": [
-      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAwOTk4MX0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=cTgof0LsN6CKuQiuG16UeM8DQg1AiGZ7waStK~DWItYS9Q~riy-y8HtGJdFP6FBiDrF6Ru1akDKLMUVYvd~hn5QL-1ehovJPCpRhGjJ-xHGKEAwq-RX6uxRUzGVGVxkS6BM4IchMBk4m8wO9tnuT54LxKfxsHVa7lvPXGtuP8YY_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
-    ]
-  },
     {
     "group": "생방송 TV",
     "logo": "",
@@ -65,19 +20,10 @@
   {
     "group": "생방송 TV",
     "logo": "",
-    "name": "JTBC.",
-    "title": "JTBC.",
-    "uris": [
-      "https://jtbclive-cdn.jtbc.co.kr/newsapp/newsapp2500.stream/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHAqOi8vanRiY2xpdmUtY2RuLmp0YmMuY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkzMzM5Mn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=fsLYC~hKfLZ7MsXwTP6er8Bh971ulgvWXrp8IaQZFzG91e-SX05OsZBHXO4DrsyuDmi6U5sG975VebsjGi4qx-HyBUdbU3pJlt1TqN26KlDF4qNgybqHXPE2Q6bqKRSsV6ZvqrW-DgukTk4a93VFqeRaJZCNlnX6abyi5putCr8_&Key-Pair-Id=pub_jtbclive-cdn.jtbc.co.kr"
-    ]
-  },
-  {
-    "group": "생방송 TV",
-    "logo": "",
     "name": "SBS.",
     "title": "SBS.",
     "uris": [
-      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc5MzA3MDEsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjIzN2EzODNlLWJkNDQtNDg1NC04NGVhLTFiMmEyZDI5YjFhMSIsImlhdCI6MTc5NzkyMzUwMX0.vM9bGEEMUTHCjJbnWhVCDE73WHBalmIRWyc5141K-7M"
+      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTc5NDIwODksInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImIzZWQ0YzQ1LTYzNjItNDYwZi1hMjhiLThlYmRhY2JkYjNjMSIsImlhdCI6MTc5NzkzNDg4OX0.mBwscZe3NCH38P6EtW3gDaoz65HO4b9GUxQEWC_1QOY"
     ]
   },
   {
@@ -92,10 +38,37 @@
   {
     "group": "생방송 TV",
     "logo": "",
-    "name": "KBS뮤직.",
-    "title": "KBS뮤직.",
+    "name": "JTBC.",
+    "title": "JTBC.",
     "uris": [
-      "https://tistory1.daumcdn.net/tistory/2864460/skin/images/CATV_74_2666F0B6.m3u8"
+      "https://jtbclive-cdn.jtbc.co.kr/newsapp/newsapp2500.stream/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHAqOi8vanRiY2xpdmUtY2RuLmp0YmMuY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzkzMzM5Mn0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=fsLYC~hKfLZ7MsXwTP6er8Bh971ulgvWXrp8IaQZFzG91e-SX05OsZBHXO4DrsyuDmi6U5sG975VebsjGi4qx-HyBUdbU3pJlt1TqN26KlDF4qNgybqHXPE2Q6bqKRSsV6ZvqrW-DgukTk4a93VFqeRaJZCNlnX6abyi5putCr8_&Key-Pair-Id=pub_jtbclive-cdn.jtbc.co.kr"
+    ]
+  },
+    {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "TV조선.",
+    "title": "TV조선.",
+    "uris": [
+      "https://tistory1.daumcdn.net/tistory/2864485/skin/images/CATV_53_245B29EC.m3u8"
+    ]
+  },
+    {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "MBN.",
+    "title": "MBN.",
+    "uris": [
+      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODAwOTk4MX0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=cTgof0LsN6CKuQiuG16UeM8DQg1AiGZ7waStK~DWItYS9Q~riy-y8HtGJdFP6FBiDrF6Ru1akDKLMUVYvd~hn5QL-1ehovJPCpRhGjJ-xHGKEAwq-RX6uxRUzGVGVxkS6BM4IchMBk4m8wO9tnuT54LxKfxsHVa7lvPXGtuP8YY_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "YTN.",
+    "title": "YTN.",
+    "uris": [
+      "https://raw.githubusercontent.com/kimJiHyan/my-live-sources/main/TVING-test.m3u8"
     ]
   },
   {
@@ -107,6 +80,42 @@
       "https://channelaid3.ichannela.com/atv3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwYXRoIjoiL2F0djMiLCJleHAiOjE3OTc5ODQwMTJ9.jsT4QGyee2vbVBYZw2Ci0O6yGlEInR_dUApONychFEI"
     ]
   },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "KBS뉴스.",
+    "title": "KBS뉴스.",
+    "uris": [
+      "https://skbcdn-aws-live.cdn.wavve.com/live/4Y/0000000K38/AVC/SD_1M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEszOC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDIwNTA0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=iQdZW2r~NZwXmA-VNur8sZ8zqR8M093a7TMnpVcAeTrCOYLTTFH89GdOxgaHEj~k7KmIh6mT-4tVTQFZfMsCHN827-RL8jJoxdorfLWpdqCYivy56MZ~oUPYZVh6Pg5KhUbl7HPf2RQbNrEkP~Sm1~LfwG3aT~F849jMjjXc2vk_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "연합뉴스TV.",
+    "title": "연합뉴스TV.",
+    "uris": [
+      "https://lgucdn-aws-live.cdn.wavve.com/live/60/0000000Y01/AVC/SD_1M/TS/KO/221026000000/live.m3u8?seek=0&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKmxndWNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjAvMDAwMDAwMFkwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDA4MTM2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=sIo0~iaaiIFX85UrecdQ0nCdyM92h7FoMA2q8ZEsYAQMbX6Y8RhcbowG2VQ~RbUCcQ~e47D-D54nGKRO~4jS7cOsOQ6YBCtImUdzdb3rE6ZkMZe6sj3a06BYeDsMUGpegVftecpY6y7vK5n075E5f3ExJQk24d2fFktnQA-otjVs8ckVcUTqru01AHk1YR09lXiGdSFv32soFRqYT0q00m4VCPADNmJd-4KJNoGi3eZlrjl~dU~z5fAGGbzatidkVAffuhG3MpgsOqwBnq-LdNk5pWkUs-oevofILYVzgHKKGuckErq~cpWTsFW3fqmHh7X-SvKnYC9O~Zc7yNUN3Q__&Key-Pair-Id=pub_wavve.lgucdn.com"
+    ]
+  },
+    {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "EBS 1.",
+    "title": "EBS 1.",
+    "uris": [
+      "https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E01/AVC/SD_1M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDIxMDY4fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=gQMKutqY~~wHulThuGUkOcB59rlNxZdn4P9w0EmGdNTEKQJTbtnnPIJ073uSmBpOwuOLJto-4sEgLzNS4mCxTemFXtuWMdjSWvHIP3ibSST-LXG-8~vVs9-hoUPY463evlzyMKRs54giYEeZhQMjyAcn67kZeCUPedniK~nCIcQ_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "EBS 2.",
+    "title": "EBS 2.",
+    "uris": [
+      "https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E07/AVC/SD_1M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MDIxODUzfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=TI6vDVvaCuhcBWwkvKjwpNPzZja6AAjB9YauuMH85HJ20KHZZUQDQhpogdb6b3kUaqpTsMkzkH3c8L9n5oOZIV9Mv~B1Bkpy1tLX5GoCYfMBoOI4fHHyC0n6vPec4ASlGhl1~9K4x71pRFP8NKBNO-6g5T5yE5IBwkqC4G923k0_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
+    ]
+  },
     {
     "group": "생방송 TV",
     "logo": "",
@@ -114,6 +123,15 @@
     "title": "조선중앙텔레비죤",
     "uris": [
       "https://live.koryocdn.org/kctv/index.m3u8"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "KBS뮤직.",
+    "title": "KBS뮤직.",
+    "uris": [
+      "https://tistory1.daumcdn.net/tistory/2864460/skin/images/CATV_74_2666F0B6.m3u8"
     ]
   },
   {

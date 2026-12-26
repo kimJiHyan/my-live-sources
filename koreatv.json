@@ -14,7 +14,7 @@
     "name": "KBS2.",
     "title": "KBS2.",
     "uris": [
-      "https://lgucdn-aws-live.cdn.wavve.com/live/4Y/0000000K02/AVC/LD_500K/TS/KO/221026000000/live.m3u8?seek=0&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKmxndWNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEswMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MzU4MTU2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=Tmueg7IO-1TLisyNTFw3RFOqZEPHoveotTCKH-IAbhkMFEWFvrKyJ2TgVmdtV15NyqBSUIEp8uuiouQ9hf3~inAOWQaS7-EdJZvlYG8lcJDWqBoM1eL0jU88qaOzs~jg7H8eX4mhE0YNoGTufAytIsQ6pCy-SH59p228YVafqyHwLGHLckk67J6F~EorUC8NjeBA8LBxTWqYk-LjOLauKwSfRIRrjQDCsc09XiJa31dMxllo84CePfwUBcB2q3V5qinfWkGFkfYqh4Op-OBRM9qJrvLyo7KP9eOHViOYhS0X7efqmXte2CH0eVl3RwKX~iAP2rhphynCR2-ChjphHA__&Key-Pair-Id=pub_wavve.lgucdn.com"
+      "https://skbcdn-aws-live.cdn.wavve.com/live/4Y/0000000K02/AVC/FHD_5M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEswMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MzcxMjQ3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=Lg7tRnWKEudhUWV~E1wAoInhBwIlAS185xPyzxWo3VQrtvc-RkV5J0bKRluQbN92vkeqLrIKxTGYkV8Q9QQbQwOdqIgAnSlp8CXy2iVTnRIota45Jnl4jZ05z1mHWe5bSjdKNeVcwtk9dBo3W-~2AwVM2fMcpRsudC7cURuyDIU_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
     ]
   },
   {
@@ -23,7 +23,7 @@
     "name": "SBS.",
     "title": "SBS.",
     "uris": [
-      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNzk5MTgsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjI0MmQ0ZmJiLTgyOTgtNDRlNi1iYTgwLTNkNjIyMzViYjM0MyIsImlhdCI6MTc5ODI3MjcxOH0.Q5_7RlQF8jjtvifOr8fqKJtdjyQ2eb5pv4FfZcAT6NA"
+      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyOTIxNDUsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImI5MmRiYzE5LWJjZjItNGU4Yy1iOGRkLTQ1OTQ4YTIyMGY4OSIsImlhdCI6MTc5ODI4NDk0NX0.bRFAv_pDODxAMKtoqXs-eY-OefnDNAZQUhDzYfE0Ic4"
     ]
   },
   {
@@ -32,7 +32,7 @@
     "name": "MBC.",
     "title": "MBC.",
     "uris": [
-      "https://tistory1.daumcdn.net/tistory/2120872/skin/images/ovenplayer.html#https://live.imnews.imbc.com/imnews/_definst_/live2.stream/playlist.m3u8?e=1798280354&h=1ea769066837f0beb940bbccae26e8c2"
+      "https://skbcdn-aws-live.cdn.wavve.com/live/55/0000000M01/AVC/FHD_5M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNTUvMDAwMDAwME0wMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MzcxMzc3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=N2nctMMj~kWpaUIuB7gI3azr7BikFtuz8XDEWOfN9rqeeP~65Dhk1PUKDUwJlLO6IqH3N2K3aQNARD5LBtEFvuhvggsSyLq6pLfIjLuuF~rLIwfQ1Ta0EWlth~nAJvv85l9nyeJXcwchtSCGIwIrtZ0OY6WBUy6RW-dR0PEXy8s_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
     ]
   },
   {

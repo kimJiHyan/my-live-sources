@@ -86,7 +86,7 @@
     "name": "KBS뉴스.",
     "title": "KBS뉴스.",
     "uris": [
-      "https://news24.gscdn.kbs.co.kr/news24-02/news24-02_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9uZXdzMjQuZ3NjZG4ua2JzLmNvLmtyL25ld3MyNC0wMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjQ3MjkxfX19XX0_&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=YCGHuKMGVS3su6gdnX59kW3VznVU0oSIaQpo4uuM1BFRRsVOt9FDEr4FUcXt0UKUaQuJ3Bo6ZnVd33I81cLRbsZF7qEnohV7F7M3kMHnzJY71aKFPeYV1rdnXR3rMcEQMaAHtYciX~fVy-UVTmave7oLi0kNGGOBwAk9tb3I6FyLMJcSGrK61uhtsdj3H9Ewcg3DF1A7~2hRPxRXehNG37Xj3EH7ro~xMedyWz3YBurHebaeH5sXeaXg5cmyvCms1tTLev9Mebrr2BR16WaNiIA32rvtIbMr3FubahhMcTfw-nYyzS71uJPAqFEokkaXDuZST7LbuNOM9meT1iB7mw__"
+      "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/81"
     ]
   },
   {
@@ -140,7 +140,7 @@
     "name": "인간극장.",
     "title": "인간극장.",
     "uris": [
-      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod9.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODM0NjEzN319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=TYprVMMfGP4sQjH6wSVNM3J~MjLJWZFo3vwGs6DQxUK3hBOcNge2riP2Mh1H-7yFVlAy6A9Q0iGbUf8xm2HcB7IObj1ykVg6l-Rq8zmZJpEX0~pbkWcJzMHsAs37UtbrFmphCgrYtMGmdxbpmt8uIH7BIUDhigrcfchaal9eekVkk8Q0CeIDBD3K2YLBY3fj8c~5hTGT-9WP~TINvS6cA7vj6y1KCk~HpN-f4O0pWcTdfy~N8qeOpgWu8T~N31M3noojs9Wh4DWYV-hctouTPg4zncO99gezFbeRB7DwqLqYilXeLXgboZwb3GcAi7zdkmvkWiABkopvWS9pvc5kQg__"
+      "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/nvod9"
     ]
   },
     {
@@ -185,7 +185,7 @@
     "name": "1박2일.",
     "title": "1박2일.",
     "uris": [
-      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod6.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODI0NzI5OH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=NBHI1CwMXyhbiQ-GvWEtje20FbBrlBRzkw4HaTyumntBPbw7PFrmJD9xurVvreFsR-dw7YCY3iQGdjPJWPcDXDK7zdJA5K3JjzwOFflC5DaYJ9ynU79xQN11y-sgdQjX-l8k6EHPJgSWcIg9qriA0Tizo0~Y73fRworaDtGG1YJHGNQaAlzh-hVwP6G4ZvT0DQjwpoBuTNHW-M4E9C9yilRfllTH-39MAwmBRtrBRoQY7jpbUN2CqwjiukwZG~WaJHFcYCloW~dDQ~iQMACD3B~J7LoimfrHS98X8BEvVMEaIOLXbwjJPQsbwwCvldGUzgaNZR1XEFhPPsTigkO4fQ__"
+      "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/nvod6"
     ]
   },
     {
@@ -240,6 +240,24 @@
     "title": "KBSKids.",
     "uris": [
       "http://koreatv.dothome.co.kr/kbskids.php"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "테스트1",
+    "title": "테스트1",
+    "uris": [
+      "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/82"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "테스트2",
+    "title": "테스트2",
+    "uris": [
+      "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/nvod7"
     ]
   },
   {

@@ -14,7 +14,7 @@
     "name": "KBS2.",
     "title": "KBS2.",
     "uris": [
-      "https://xzx.kr/mbc_1233"
+      "https://lgucdn-aws-live.cdn.wavve.com/live/4Y/0000000K02/AVC/LD_500K/TS/KO/221026000000/live.m3u8?seek=0&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKmxndWNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEswMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MzU4MTU2fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=Tmueg7IO-1TLisyNTFw3RFOqZEPHoveotTCKH-IAbhkMFEWFvrKyJ2TgVmdtV15NyqBSUIEp8uuiouQ9hf3~inAOWQaS7-EdJZvlYG8lcJDWqBoM1eL0jU88qaOzs~jg7H8eX4mhE0YNoGTufAytIsQ6pCy-SH59p228YVafqyHwLGHLckk67J6F~EorUC8NjeBA8LBxTWqYk-LjOLauKwSfRIRrjQDCsc09XiJa31dMxllo84CePfwUBcB2q3V5qinfWkGFkfYqh4Op-OBRM9qJrvLyo7KP9eOHViOYhS0X7efqmXte2CH0eVl3RwKX~iAP2rhphynCR2-ChjphHA__&Key-Pair-Id=pub_wavve.lgucdn.com"
     ]
   },
   {
@@ -23,7 +23,7 @@
     "name": "SBS.",
     "title": "SBS.",
     "uris": [
-      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNzQwNjUsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjQ4MzZmNTcyLWZjNTctNGJkZS1iYzk1LTUxMGM4MmRiODBhYyIsImlhdCI6MTc5ODI2Njg2NX0.dj-rzPRCszCv3MQw2mUFRQ786z23w8Yz_ge5zxX7I44"
+      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTgyNzk5MTgsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjI0MmQ0ZmJiLTgyOTgtNDRlNi1iYTgwLTNkNjIyMzViYjM0MyIsImlhdCI6MTc5ODI3MjcxOH0.Q5_7RlQF8jjtvifOr8fqKJtdjyQ2eb5pv4FfZcAT6NA"
     ]
   },
   {
@@ -32,7 +32,7 @@
     "name": "MBC.",
     "title": "MBC.",
     "uris": [
-      "https://live.imnews.imbc.com/imnews/_definst_/live2.stream/playlist.m3u8?e=1798268415&h=589120a39785f71853e98c2e6e7eba50"
+      "https://tistory1.daumcdn.net/tistory/2120872/skin/images/ovenplayer.html#https://live.imnews.imbc.com/imnews/_definst_/live2.stream/playlist.m3u8?e=1798280354&h=1ea769066837f0beb940bbccae26e8c2"
     ]
   },
   {
@@ -59,7 +59,7 @@
     "name": "MBN.",
     "title": "MBN.",
     "uris": [
-      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODI1OTQ3M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=lEd4LSo-KqSwhg2tPrCE-rTb0G6LVtTUayM~LF2dSjpiom7YVcUicw~UYep5Uipf9nnB-nziNqwshRaqYVNBmkVRJmsOoM9rJt6B7UT-~bQTLuSaRfMxef6C8OlVY0nn8q--ZITfdLCFChAj7r2AvZL~n2D8qWlawEK8i0QOHTA_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
+      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODM1OTU4M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=11jD6v1hOnsr~od8qZa-nSO8cOLWw7HWTLCt5B-0u1puxA-Q0J1v-4IkgkoWnUCNgqsBPVqeqU~in6w85VIISPRDnM04P1LkyWej8z2d0Sai4-~Y5jbgrlv5D01UWKBAyfwmDb8IwcBW8LcZd7w7HoZ1KBvcLQfCfvd31kEKmTQ_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
     ]
   },
   {
@@ -68,7 +68,7 @@
     "name": "YTN.",
     "title": "YTN.",
     "uris": [
-      "https://skbcdn-aws-live.cdn.wavve.com/live/08/00000C2101/AVC/SD_1M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMDgvMDAwMDBDMjEwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjU5NjYxfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=s5Vy0ggqSKF8c-4J2jVVGuWK-njbjSTK9SninB8UD9p8L~AIBWi9Hth0QANJ5NuLmYUGhboOgKgFqwAupL9uUdsLnAaEiYt2tQedYTYKYxzBMYnmqF0jiU9r9R4r-1--cDKRzq4eEiCIcruCQn5VG9i2N5E10uA-KXNxxb-qpf8_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
+      "https://lgucdn-aws-live.cdn.wavve.com/live/60/0000000Y01/AVC/LD_500K/TS/KO/221026000000/live.m3u8?seek=0&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKmxndWNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNjAvMDAwMDAwMFkwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MzYzMjI1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=tMTv7aSGyqkW5L03ndRFfJZgKzQtPk5VfQBk-38AtoTlUzyg6-do4F485hYK4YNS1AlynSObdGJUSEXrPVmMbALSi8UqjfPdKOrNijDEXR5khsbCSNd3RpCj3dvMzO-mieuBbXS3qRtV6zEeCpETjbreyalFP-VHtVQr26HpGf~7jzFStp00Odwq3geQRUvgKEMetQk5R1QypZYF81Ofcz1BVZCYl2VQGniVYX7qLT8f-liOikr9djFddAqPzg5eNyjkU72M8Ie6kAg9WyhrSU5zKcWHzLKFRwHA4xou3q1lVBWhx5Gcs-QVtAtj-Ah3IhKXv-Q7WpR9-qEMj9tdJQ__&Key-Pair-Id=pub_wavve.lgucdn.com"
     ]
   },
   {
@@ -77,7 +77,7 @@
     "name": "채널A.",
     "title": "채널A.",
     "uris": [
-      "https://channelaid3.ichannela.com/atv3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwYXRoIjoiL2F0djMiLCJleHAiOjE3OTgyNDMyMDR9.zsXG7OMws1IjVk-D4itpo9ExMxeCsW2xRlbJ2rRHbEY"
+      "https://channelaid3.ichannela.com/atv3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwYXRoIjoiL2F0djMiLCJleHAiOjE3OTgzMjk2MTV9.vpGjuYV1T8KZMy-sXsd3njmq5N2wvTC2h3nVqy11LMI"
     ]
   },
   {
@@ -104,7 +104,7 @@
     "name": "EBS 1.",
     "title": "EBS 1.",
     "uris": [
-      "https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E01/AVC/SD_1M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjU4NzkyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=qBmpZpYYT19ZWK-MImADri7HYDL3CuesojkjfS4PZOtPtJCU5MxjKV8ajw7Zf-t7K~a-Ze5M14pme8qBxojV2TkmKtVw3w3L7vbFkmM~BzOvXEGjibUpP91UUD330xMxHMUD6Q-bzW9CcCw5aPR1B7Ze~qEfWZdq4VvUOqHowRw_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
+      "https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E01/AVC/LD_500K/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MzU5NjcyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=ukkxc55TXeGieQyXbiqTlRB9SSyKm5FHbk5zAcIth7O8yoa3Gt1njCyczz7UODvulo2WALeJjqYD9M6sSSpzfmXqLgWrZiv911MrROQv7JW7EaYfZZR3B27wYJnzdFdwB07ta5tyyFEU~oIOA7oiK5WYYgGnAfQbjk1gnwzJx4k_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
     ]
   },
   {
@@ -113,7 +113,7 @@
     "name": "EBS 2.",
     "title": "EBS 2.",
     "uris": [
-      "https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E07/AVC/SD_1M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MjU4ODQ0fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=T6o23MgdzQR3rTHYFmtPC8T5RDCzoPA9GNmap69SLqLjEEs~JDSLIDOwuOzftwlq8WETeMzDa39N3iuRvqVzD96C7rIam2dlnEQUkcuxQ1iRNnlJgkRk8oT7nShkEXL9Ml2WqKD53GrSUMSbgfbrbshEpquNJHdGmx7MZZAlEzU_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
+      "https://skbcdn-aws-live.cdn.wavve.com/live/2I/0000000E07/AVC/LD_500K/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvMkkvMDAwMDAwMEUwNy8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4MzU5ODYwfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=WakP2EAk~epbAz0UbZgeMdXi8TWzaCM~gDWg7hPkNu0VpgzhEstmDm-kkLfuGp-BZPzk1Qhs5QzWLP3g4kW5sfRrIHTneBghfc0ujggkUBJg16yH~LTLGz8mETg214Wk7RbQpIwhSeNPnC7or3UI2v6xLaxb8m3wTo0Wh7swGes_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
     ]
   },
     {

@@ -1,12 +1,30 @@
 #!/usr/bin/env python3
+import html
 import json
+import re
 import sys
 from pathlib import Path
 from urllib.parse import unquote, urldefrag
 from urllib.request import Request, urlopen
 
-SOURCE_URL = "http://www.hwado.net/webtv/catv/51_1_D27B6BD7.php"
-TARGET_NAME = "JTBC."
+SOURCES = (
+    {
+        "url": "http://www.hwado.net/webtv/catv/51_1_D27B6BD7.php",
+        "name": "JTBC.",
+    },
+    {
+        "url": "http://www.hwado.net/webtv/public/31_59155AA4.php",
+        "name": "SBS.",
+    },
+    {
+        "url": "http://www.hwado.net/webtv/public/23_1_F7E3EBAA.php",
+        "name": "MBC.",
+    },
+    {
+        "url": "http://www.hwado.net/webtv/catv/52_440DD7EA.php",
+        "name": "채널A.",
+    },
+)
 JSON_PATH = Path("koreatv.json")
 USER_AGENT = (
     "Mozilla/5.0 (Linux; Android 10; K) "
@@ -15,19 +33,36 @@ USER_AGENT = (
 )
 
 
-def fetch_current_m3u8() -> str:
-    request = Request(SOURCE_URL, headers={"User-Agent": USER_AGENT})
+def as_m3u8(candidate: str) -> str | None:
+    candidate = html.unescape(unquote(candidate)).strip().strip("'\"")
+    fragment = urldefrag(candidate).fragment
+    if fragment.lower().startswith(("http://", "https://")):
+        candidate = fragment
+    if candidate.lower().startswith(("http://", "https://")) and ".m3u8" in candidate.lower():
+        return candidate
+    return None
+
+
+def fetch_current_m3u8(source_url: str) -> str:
+    request = Request(source_url, headers={"User-Agent": USER_AGENT})
     with urlopen(request, timeout=30) as response:
         final_url = response.geturl()
+        body = response.read(300_000).decode("utf-8", "ignore")
 
-    # The mobile redirect places the temporary playback URL after the # fragment.
-    fragment = urldefrag(final_url).fragment
-    candidate = unquote(fragment).strip()
-    if not candidate.lower().startswith(("http://", "https://")):
-        raise RuntimeError("mobile redirect did not contain a playback URL")
-    if ".m3u8" not in candidate.lower():
-        raise RuntimeError("mobile redirect did not contain an M3U8 URL")
-    return candidate
+    # Some pages put the player URL in the final URL fragment; others use meta refresh.
+    candidates = [urldefrag(final_url).fragment]
+    candidates.extend(
+        re.findall(
+            r"<meta[^>]+http-equiv\s*=\s*['\"]?refresh['\"]?[^>]+content\s*=\s*['\"]?[^>]*?url\s*=\s*([^'\" >]+)",
+            body,
+            flags=re.IGNORECASE,
+        )
+    )
+    for candidate in candidates:
+        parsed = as_m3u8(candidate)
+        if parsed:
+            return parsed
+    raise RuntimeError("page did not contain a usable M3U8 URL")
 
 
 def main() -> int:
@@ -37,25 +72,30 @@ def main() -> int:
     with JSON_PATH.open("r", encoding="utf-8") as handle:
         channels = json.load(handle)
 
-    current_url = fetch_current_m3u8()
-    matches = [item for item in channels if item.get("name") == TARGET_NAME]
-    if len(matches) != 1:
-        raise RuntimeError(f"expected exactly one {TARGET_NAME!r} channel, found {len(matches)}")
+    changed = []
+    for source in SOURCES:
+        current_url = fetch_current_m3u8(source["url"])
+        matches = [item for item in channels if item.get("name") == source["name"]]
+        if len(matches) != 1:
+            raise RuntimeError(
+                f"expected exactly one {source['name']!r} channel, found {len(matches)}"
+            )
+        item = matches[0]
+        uris = item.get("uris")
+        if not isinstance(uris, list) or not uris:
+            raise RuntimeError(f"{source['name']!r} has no usable uris array")
+        if uris[0] != current_url:
+            item["uris"][0] = current_url
+            changed.append(source["name"])
 
-    item = matches[0]
-    uris = item.get("uris")
-    if not isinstance(uris, list) or not uris:
-        raise RuntimeError(f"{TARGET_NAME!r} has no usable uris array")
-
-    if uris[0] == current_url:
-        print("JTBC address is unchanged")
+    if not changed:
+        print("JTBC and SBS addresses are unchanged")
         return 0
 
-    item["uris"][0] = current_url
     with JSON_PATH.open("w", encoding="utf-8") as handle:
         json.dump(channels, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
-    print("JTBC address updated")
+    print("updated: " + ", ".join(changed))
     return 0
 
 

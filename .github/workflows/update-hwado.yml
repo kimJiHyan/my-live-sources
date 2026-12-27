@@ -2,6 +2,7 @@ name: Update JTBC, SBS, MBC and Channel A playback URLs
 
 on:
   workflow_dispatch:
+  # GitHub scheduler: check temporary playback URLs every five minutes.
   schedule:
     - cron: "*/5 * * * *"
 

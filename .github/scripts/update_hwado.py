@@ -46,7 +46,7 @@ def as_m3u8(candidate: str) -> str | None:
 
 def fetch_current_m3u8(source_url: str) -> str:
     request = Request(source_url, headers={"User-Agent": USER_AGENT})
-    with urlopen(request, timeout=30) as response:
+    with urlopen(request, timeout=10) as response:
         final_url = response.geturl()
         body = response.read(300_000).decode("utf-8", "ignore")
 

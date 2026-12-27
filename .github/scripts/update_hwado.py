@@ -25,6 +25,10 @@ SOURCES = (
         "url": "http://www.hwado.net/webtv/catv/52_440DD7EA.php",
         "name": "채널A.",
     },
+    {
+        "url": "https://is.gd/ltPQuT",
+        "name": "TV조선.",
+    },
 )
 JSON_PATH = Path("koreatv.json")
 USER_AGENT = (

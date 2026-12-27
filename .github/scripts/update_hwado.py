@@ -3,6 +3,7 @@ import html
 import json
 import re
 import sys
+import time
 from pathlib import Path
 from urllib.parse import unquote, urldefrag
 from urllib.request import Request, urlopen
@@ -65,6 +66,19 @@ def fetch_current_m3u8(source_url: str) -> str:
     raise RuntimeError("page did not contain a usable M3U8 URL")
 
 
+def fetch_with_retries(source_url: str, name: str) -> str:
+    last_error = None
+    for attempt in range(1, 4):
+        try:
+            return fetch_current_m3u8(source_url)
+        except Exception as exc:
+            last_error = exc
+            print(f"{name}: attempt {attempt}/3 failed: {exc}", file=sys.stderr)
+            if attempt < 3:
+                time.sleep(2)
+    raise RuntimeError(str(last_error))
+
+
 def main() -> int:
     if not JSON_PATH.exists():
         raise RuntimeError(f"missing {JSON_PATH}")
@@ -73,29 +87,37 @@ def main() -> int:
         channels = json.load(handle)
 
     changed = []
+    failed = []
     for source in SOURCES:
-        current_url = fetch_current_m3u8(source["url"])
-        matches = [item for item in channels if item.get("name") == source["name"]]
-        if len(matches) != 1:
-            raise RuntimeError(
-                f"expected exactly one {source['name']!r} channel, found {len(matches)}"
-            )
-        item = matches[0]
-        uris = item.get("uris")
-        if not isinstance(uris, list) or not uris:
-            raise RuntimeError(f"{source['name']!r} has no usable uris array")
-        if uris[0] != current_url:
-            item["uris"][0] = current_url
-            changed.append(source["name"])
+        try:
+            current_url = fetch_with_retries(source["url"], source["name"])
+            matches = [item for item in channels if item.get("name") == source["name"]]
+            if len(matches) != 1:
+                raise RuntimeError(
+                    f"expected exactly one {source['name']!r} channel, found {len(matches)}"
+                )
+            item = matches[0]
+            uris = item.get("uris")
+            if not isinstance(uris, list) or not uris:
+                raise RuntimeError(f"{source['name']!r} has no usable uris array")
+            if uris[0] != current_url:
+                item["uris"][0] = current_url
+                changed.append(source["name"])
+        except Exception as exc:
+            failed.append(f"{source['name']}: {exc}")
 
     if not changed:
-        print("JTBC and SBS addresses are unchanged")
+        if failed:
+            raise RuntimeError("; ".join(failed))
+        print("all playback addresses are unchanged")
         return 0
 
     with JSON_PATH.open("w", encoding="utf-8") as handle:
         json.dump(channels, handle, ensure_ascii=False, indent=2)
         handle.write("\n")
     print("updated: " + ", ".join(changed))
+    if failed:
+        print("skipped: " + "; ".join(failed), file=sys.stderr)
     return 0
 
 

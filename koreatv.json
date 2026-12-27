@@ -5,7 +5,7 @@
     "name": "KBS1.",
     "title": "KBS1.",
     "uris": [
-      "https://1tv.gscdn.kbs.co.kr/1tv_3.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xdHYuZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg1NDc3MDd9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=RvL~idaC-qVR-f7ioKeoFdY6slve5gBLRLHc40b~GdLS16oW1gG6iasut8E2m-0NqJLrXZBzJ9bgbFq4XjUCEAjasog9Y2eGUOg~qscNmLBbVy6R3v6jgdgVNDSDevzSFOmYqrcniYSCN7H443w2ma6OG1qXMg1fXCIYChORNbtb3fDH3A4ViSMpeJsf9s51lg4nDWxd3LePtd7HdXGfMyBGxgtCms9QeBxM7V1cmRXpfG0rdV5cjHYMLxF~HtaRoK6TZRDolsEPihwx1PBiCf~AvJnpMP0puSK00xSuPDSbTDH-qVqH9Nk2qMdfSBfo0FpMBZNpLWRCZmncZvJ45g__"
+      "https://skbcdn-aws-live.cdn.wavve.com/live/4Y/0000000K01/AVC/FHD_5M/TS/KO/221026000000/live.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEswMS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NDY0NDQ3fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=EapglQylAhFTRC6mJkakrrwYis0nNC-pm3VfsN99BrAv0gFgYxm6hUU-eKT4zTox46LqyqJvI8l49VWQpK7Ge8Nprof1tiqoz6kMi5PoCdqE~PmD6Up54zLDdooyrvFDbfaajqIQkLOyYy5-vuN863VxuMsoAbHbJzZeMRCMl8U_&Key-Pair-Id=pub_wavve.skcdn.net&seek=0"
     ]
   },
   {
@@ -14,7 +14,7 @@
     "name": "KBS2.",
     "title": "KBS2.",
     "uris": [
-      "https://skbcdn-aws-live.cdn.wavve.com/live/4Y/0000000K02/SDR_AVC-FHD_ABR-TS-KO-221026000000.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKnNrYmNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEswMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NDU4NDQ5fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=PMPUcfEaxwYsHaW~JXdJamhK29CDtnVspM1VqdFj-SKMfFVGk6KH-R9AU9x6zKRmBF01haFa97jlBahEPsbnf9mVN1niA~8tLYtGcE1V~UaTtfGfmYhcGNGxhPxL4pRllQDZrvY5j0j8cFmiKi0NHqDs4GvL5~qyDT4BRF3Eg6c_&Key-Pair-Id=pub_wavve.skcdn.net"
+      "https://lgucdn-aws-live.cdn.wavve.com/live/4Y/0000000K02/AVC/FHD_5M/TS/KO/221026000000/live.m3u8?seek=0&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKmxndWNkbi1hd3MtbGl2ZS5jZG4ud2F2dmUuY29tL2xpdmUvNFkvMDAwMDAwMEswMi8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NDY0NTAyfSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9fX1dfQ__&Signature=Zy85ecSy5MdAq3ww5tlcjcKl8tLGWnORi-LY9aL29fD-y-e8GTW5rC9rUIQRZki0UEUBDDjKzjLsaqAAwI5iWIlFyfRO9ntTi20eP1WIecS7BcwX0ylWt6nRHcMy8BWtnuX7E0UrSOeeGjIGRhLGuyVp3~O2~15VHWyDUAs244OHfj7I0S3Fh~Qpt4biYtMtubNvE4gYH9qHZh26T-wyPotRIhwcbiPoi6AxENeIjTEiL5EBZRjOQ-KrR33YEFODwOPa7I6Z45OgYtHFUnbIDEOLDpiNVXjJjV7yf-5dZGgl~7ra4gpslJl9Wg7NgL~f5SWwKBFy~OBVRN2HPvffUQ__&Key-Pair-Id=pub_wavve.lgucdn.com"
     ]
   },
   {

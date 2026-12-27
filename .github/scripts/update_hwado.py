@@ -16,6 +16,14 @@ SOURCES = (
         "url": "http://www.hwado.net/webtv/public/31_59155AA4.php",
         "name": "SBS.",
     },
+    {
+        "url": "http://www.hwado.net/webtv/public/23_1_F7E3EBAA.php",
+        "name": "MBC.",
+    },
+    {
+        "url": "http://www.hwado.net/webtv/catv/52_440DD7EA.php",
+        "name": "채널A.",
+    },
 )
 JSON_PATH = Path("koreatv.json")
 USER_AGENT = (

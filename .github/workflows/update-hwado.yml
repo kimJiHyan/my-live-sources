@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
 
 concurrency:
   group: update-live-urls
@@ -29,14 +28,14 @@ jobs:
       - name: Fetch current JTBC, SBS, MBC and Channel A URLs
         run: python .github/scripts/update_hwado.py
 
-      - name: Create or update refresh PR
-        uses: peter-evans/create-pull-request@v7
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          branch: automation/jtbc-url
-          delete-branch: false
-          commit-message: "chore: refresh JTBC SBS MBC and Channel A URLs"
-          title: "自动更新 JTBC、SBS、MBC 和 채널A 临时播放地址"
-          body: |
-            由 GitHub Actions 自动抓取 hwado 手机页面中的最新 JTBC、SBS、MBC 和 채널A 临时地址。
-            仅修改 `koreatv.json` 的 `JTBC.`、`SBS.`、`MBC.` 和 `채널A.` 条目；请确认授权后再合并。
+      - name: Commit changed URLs directly to main
+        run: |
+          if git diff --quiet -- koreatv.json; then
+            echo "No playback URL changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add koreatv.json
+          git commit -m "chore: refresh JTBC SBS MBC and Channel A URLs"
+          git push origin HEAD:main

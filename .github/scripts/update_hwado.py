@@ -92,7 +92,7 @@ def main() -> int:
         channels = json.load(handle)
 
     changed = []
-    failed = []
+    failed = {}
 
     # Fetch all independent source pages concurrently so one slow source does
     # not make the other four wait. JSON updates are still applied below in
@@ -108,7 +108,7 @@ def main() -> int:
             try:
                 fetched[source["name"]] = future.result()
             except Exception as exc:
-                failed.append(f"{source['name']}: {exc}")
+                failed[source["name"]] = str(exc)
 
     for source in SOURCES:
         if source["name"] not in fetched:
@@ -128,7 +128,17 @@ def main() -> int:
                 item["uris"][0] = current_url
                 changed.append(source["name"])
         except Exception as exc:
-            failed.append(f"{source['name']}: {exc}")
+            failed[source["name"]] = str(exc)
+
+    print("--- source status ---")
+    for source in SOURCES:
+        name = source["name"]
+        if name in failed:
+            print(f"{name}: failed: {failed[name]}")
+        elif name in changed:
+            print(f"{name}: updated")
+        else:
+            print(f"{name}: fetched, unchanged")
 
     if not changed:
         if failed:
@@ -141,7 +151,11 @@ def main() -> int:
         handle.write("\n")
     print("updated: " + ", ".join(changed))
     if failed:
-        print("skipped: " + "; ".join(failed), file=sys.stderr)
+        print(
+            "skipped: "
+            + "; ".join(f"{name}: {error}" for name, error in failed.items()),
+            file=sys.stderr,
+        )
     return 0
 
 

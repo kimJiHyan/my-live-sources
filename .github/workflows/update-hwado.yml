@@ -1,4 +1,4 @@
-name: Update JTBC, SBS, MBC, Channel A and TV Chosun playback URLs
+name: Update JTBC, SBS, MBC, Channel A, TV Chosun and MBN playback URLs
 
 on:
   workflow_dispatch:
@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Fetch current JTBC, SBS, MBC, Channel A and TV Chosun URLs
+      - name: Fetch current JTBC, SBS, MBC, Channel A, TV Chosun and MBN URLs
         run: python .github/scripts/update_hwado.py
 
       - name: Commit changed URLs directly to main with retry
@@ -47,7 +47,7 @@ jobs:
             fi
 
             git add koreatv.json
-            git commit -m "chore: refresh JTBC SBS MBC Channel A and TV Chosun URLs"
+            git commit -m "chore: refresh JTBC SBS MBC Channel A TV Chosun and MBN URLs"
             if git push origin HEAD:main; then
               exit 0
             fi

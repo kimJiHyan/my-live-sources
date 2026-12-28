@@ -30,6 +30,10 @@ SOURCES = (
         "url": "https://is.gd/ltPQuT",
         "name": "TV조선.",
     },
+    {
+        "url": "https://www.mbn.co.kr/player/mbnStreamAuth_new_live.mbn?vod_url=https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8",
+        "name": "MBN.",
+    },
 )
 JSON_PATH = Path("koreatv.json")
 USER_AGENT = (
@@ -55,8 +59,9 @@ def fetch_current_m3u8(source_url: str) -> str:
         final_url = response.geturl()
         body = response.read(300_000).decode("utf-8", "ignore")
 
-    # Some pages put the player URL in the final URL fragment; others use meta refresh.
-    candidates = [urldefrag(final_url).fragment]
+    # Some sources return the M3U8 as plain text; others put it in the final
+    # URL fragment or a meta refresh.
+    candidates = [body, urldefrag(final_url).fragment]
     candidates.extend(
         re.findall(
             r"<meta[^>]+http-equiv\s*=\s*['\"]?refresh['\"]?[^>]+content\s*=\s*['\"]?[^>]*?url\s*=\s*([^'\" >]+)",

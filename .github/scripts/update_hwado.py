@@ -44,7 +44,18 @@ USER_AGENT = (
 
 
 def as_m3u8(candidate: str) -> str | None:
-    candidate = html.unescape(unquote(candidate)).strip().strip("'\"")
+    candidate = html.unescape(unquote(candidate)).strip()
+    # Some SBS responses append the closing HTML after the meta-refresh URL.
+    # Extract only the actual URL token before validating it as an M3U8.
+    match = re.search(
+        r"https?://[^<>\"'\s]+?\.m3u8(?:\?[^<>\"'\s]*)?",
+        candidate,
+        flags=re.IGNORECASE,
+    )
+    if match:
+        candidate = match.group(0)
+    else:
+        candidate = candidate.strip("'\"")
     fragment = urldefrag(candidate).fragment
     if fragment.lower().startswith(("http://", "https://")):
         candidate = fragment

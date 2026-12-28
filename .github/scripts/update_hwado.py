@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import html
 import json
 import re
@@ -92,9 +93,28 @@ def main() -> int:
 
     changed = []
     failed = []
+
+    # Fetch all independent source pages concurrently so one slow source does
+    # not make the other four wait. JSON updates are still applied below in
+    # the stable SOURCES order.
+    fetched = {}
+    with ThreadPoolExecutor(max_workers=len(SOURCES)) as executor:
+        futures = {
+            executor.submit(fetch_with_retries, source["url"], source["name"]): source
+            for source in SOURCES
+        }
+        for future in as_completed(futures):
+            source = futures[future]
+            try:
+                fetched[source["name"]] = future.result()
+            except Exception as exc:
+                failed.append(f"{source['name']}: {exc}")
+
     for source in SOURCES:
+        if source["name"] not in fetched:
+            continue
         try:
-            current_url = fetch_with_retries(source["url"], source["name"])
+            current_url = fetched[source["name"]]
             matches = [item for item in channels if item.get("name") == source["name"]]
             if len(matches) != 1:
                 raise RuntimeError(

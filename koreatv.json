@@ -20,6 +20,24 @@
   {
     "group": "생방송 TV",
     "logo": "",
+    "name": "SBS-02.",
+    "title": "SBS-02.",
+    "uris": [
+      "http://43.164.132.11/kakaotv/get_channel.php?channel=sbs"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "MBC-02.",
+    "title": "MBC-02.",
+    "uris": [
+      "http://43.164.132.11/kakaotv/get_channel.php?channel=mbc"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
     "name": "SBS.",
     "title": "SBS.",
     "uris": [

@@ -41,7 +41,7 @@
     "name": "SBS.",
     "title": "SBS.",
     "uris": [
-      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MDcyNjQsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImY1OGI3ODNiLWRkNWUtNGY3MC1hOThjLTcwMmI3NDJjOGE5YyIsImlhdCI6MTc5ODYwMDA2NH0.xAFtG4fpY4rK9VntKipQ-rcgp9et7TuL2dGjVJU1gD8"
+      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MDc0NTQsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjJkMzUyZjcwLTIyYzQtNDk5ZC1iMzNiLTc3ZjIwMmM2ZWUyZiIsImlhdCI6MTc5ODYwMDI1NH0.dgYuAgIV-8LhzzSegBYsSSrgdeqdtfaZpMShzTFjmho"
     ]
   },
   {
@@ -59,7 +59,7 @@
     "name": "JTBC.",
     "title": "JTBC.",
     "uris": [
-      "https://jtbclive-cdn.jtbc.co.kr/newsapp/newsapp2500.stream/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHAqOi8vanRiY2xpdmUtY2RuLmp0YmMuY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODY0MzI2NH0sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=Bk~XsiwYPxIRPjivMncDSYt1tGuoyxzS0azmgRAwSsLKYMBNM43s07S-ZjMVI13h8x9fYs1aPiJygPkLjwl9ZmTnBQyjLxcmrxFuMR~zF4ScqHXayIlH30GYmB95nviRCYh-vG8d41tbl8M~10ZQLRfD5jBE1D3Gngrdf0dieW0_&Key-Pair-Id=pub_jtbclive-cdn.jtbc.co.kr"
+      "https://jtbclive-cdn.jtbc.co.kr/newsapp/newsapp2500.stream/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOiBbeyJSZXNvdXJjZSI6Imh0dHAqOi8vanRiY2xpdmUtY2RuLmp0YmMuY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODY0MzQ1M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=KWeM-INOQWc9ba56Wqo8jb~0RTWpVHzdsY0uJu7DO0uff7AWrZiNwN~4aF4ip3M0y1kJN5plV9s91GTQMcIjSXr6UxmnRRyIT5O32YMbog1DcX6-Mh5jz9EgO~5yoqpDxEzOGOgGnFYKT5RDHXMWP~Bef6AOL6o5VRgrFn0Zt1U_&Key-Pair-Id=pub_jtbclive-cdn.jtbc.co.kr"
     ]
   },
   {
@@ -77,7 +77,7 @@
     "name": "MBN.",
     "title": "MBN.",
     "uris": [
-      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODY4NjQ2M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=oy99KcNQ1op4PvgiKC7jqFHKafnoqwF~WHnGtUlOSVnIE2CRQsp9Qo0HOXTu5sK1k1J1Tks5wsS7ZDF-lDIQPbInAWDw~sJtNmIeeCl5lW5uoVIXNrMPCTFbvqry97W-Jjq27MG9eQYAh~-eEbHNAMY5cDMffrabhGyBm7a5Z9s_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
+      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODY4NjY1M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=SsALk4uWLpKVeGxf23wiyw84tU7J8ZjZShGrlgEgv6EPx1~capMz087yMhtLEyKPgx9q-Dog~Vv6j~WMKjqF5UpDMwRnNvkH7MkXwA5jJzmXMfqtm3NHOnh-pP3lAUH43788QsgvkHvYx22OQt8dgOobZ-1KQIPiWiFlRPeuu~o_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
     ]
   },
   {
@@ -95,7 +95,7 @@
     "name": "채널A.",
     "title": "채널A.",
     "uris": [
-      "https://channelaid3.ichannela.com/atv3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwYXRoIjoiL2F0djMiLCJleHAiOjE3OTg2NzIwNjJ9.f0FXZ6sxit9eWoWY7_3UWZUwGDaGfQ9XSNm3t5oN_jk"
+      "https://channelaid3.ichannela.com/atv3/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwYXRoIjoiL2F0djMiLCJleHAiOjE3OTg2NzIyNTN9.yDybs5PjYarxJBZN6vuCy4IQXy5z7yDqz3OnsTcfqGM"
     ]
   },
   {

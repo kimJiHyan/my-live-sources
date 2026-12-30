@@ -35,6 +35,19 @@ SOURCES = (
         "name": "MBN.",
     },
 )
+KBS_SOURCES = (
+    {
+        "url": "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/nvod9",
+        "name": "인간극장.",
+        "kind": "kbs",
+    },
+    {
+        "url": "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/nvod6",
+        "name": "1박2일.",
+        "kind": "kbs",
+    },
+)
+ALL_SOURCES = SOURCES + KBS_SOURCES
 JSON_PATH = Path("koreatv.json")
 USER_AGENT = (
     "Mozilla/5.0 (Linux; Android 10; K) "
@@ -45,8 +58,6 @@ USER_AGENT = (
 
 def as_m3u8(candidate: str) -> str | None:
     candidate = html.unescape(unquote(candidate)).strip()
-    # Some SBS responses append the closing HTML after the meta-refresh URL.
-    # Extract only the actual URL token before validating it as an M3U8.
     match = re.search(
         r"https?://[^<>\"'\s]+?\.m3u8(?:\?[^<>\"'\s]*)?",
         candidate,
@@ -70,8 +81,6 @@ def fetch_current_m3u8(source_url: str) -> str:
         final_url = response.geturl()
         body = response.read(300_000).decode("utf-8", "ignore")
 
-    # Some sources return the M3U8 as plain text; others put it in the final
-    # URL fragment or a meta refresh.
     candidates = [body, urldefrag(final_url).fragment]
     candidates.extend(
         re.findall(
@@ -87,14 +96,38 @@ def fetch_current_m3u8(source_url: str) -> str:
     raise RuntimeError("page did not contain a usable M3U8 URL")
 
 
-def fetch_with_retries(source_url: str, name: str) -> str:
+def fetch_kbs_m3u8(source_url: str) -> str:
+    request = Request(
+        source_url,
+        headers={
+            "Accept": "application/json",
+            "User-Agent": USER_AGENT,
+            "Referer": "https://webtv.dothome.co.kr/index.php",
+        },
+    )
+    with urlopen(request, timeout=30) as response:
+        payload = json.loads(response.read(300_000).decode("utf-8", "ignore"))
+
+    items = payload.get("channel_item") or []
+    if not items:
+        raise RuntimeError("KBS response has no channel_item")
+    service_url = items[0].get("service_url")
+    parsed = as_m3u8(service_url or "")
+    if not parsed:
+        raise RuntimeError("KBS service_url is empty or not an M3U8 URL")
+    return parsed
+
+
+def fetch_with_retries(source: dict) -> str:
     last_error = None
     for attempt in range(1, 4):
         try:
-            return fetch_current_m3u8(source_url)
+            if source.get("kind") == "kbs":
+                return fetch_kbs_m3u8(source["url"])
+            return fetch_current_m3u8(source["url"])
         except Exception as exc:
             last_error = exc
-            print(f"{name}: attempt {attempt}/3 failed: {exc}", file=sys.stderr)
+            print(f"{source['name']}: attempt {attempt}/3 failed: {exc}", file=sys.stderr)
             if attempt < 3:
                 time.sleep(2)
     raise RuntimeError(str(last_error))
@@ -109,16 +142,9 @@ def main() -> int:
 
     changed = []
     failed = {}
-
-    # Fetch all independent source pages concurrently so one slow source does
-    # not make the other four wait. JSON updates are still applied below in
-    # the stable SOURCES order.
     fetched = {}
-    with ThreadPoolExecutor(max_workers=len(SOURCES)) as executor:
-        futures = {
-            executor.submit(fetch_with_retries, source["url"], source["name"]): source
-            for source in SOURCES
-        }
+    with ThreadPoolExecutor(max_workers=len(ALL_SOURCES)) as executor:
+        futures = {executor.submit(fetch_with_retries, source): source for source in ALL_SOURCES}
         for future in as_completed(futures):
             source = futures[future]
             try:
@@ -126,7 +152,7 @@ def main() -> int:
             except Exception as exc:
                 failed[source["name"]] = str(exc)
 
-    for source in SOURCES:
+    for source in ALL_SOURCES:
         if source["name"] not in fetched:
             continue
         try:
@@ -147,7 +173,7 @@ def main() -> int:
             failed[source["name"]] = str(exc)
 
     print("--- source status ---")
-    for source in SOURCES:
+    for source in ALL_SOURCES:
         name = source["name"]
         if name in failed:
             print(f"{name}: failed: {failed[name]}")

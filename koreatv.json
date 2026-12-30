@@ -245,6 +245,24 @@
   {
     "group": "생방송 TV",
     "logo": "",
+    "name": "어린이만화동산.",
+    "title": "어린이만화동산.",
+    "uris": [
+      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod10.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc5MDUwM319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=BXFNoXbOGFJlIwjs0a44Izns0RKIBFLfD566W3N0pQ9Xvz3oPNTYFMVStYanXXwgwoMzfvInvS2U9xmpDyTWx6IH3qMeLFokS5CgUCh~Ql8ETooq6zJT4LFt3D1e5mOALDB~nd8Fpx9Up5IIve6EqisfZ1H06DvK939oWAfQWEU8RFHxIRD8fxFiDTcIrkSPFrYFEFWbdNkFCa1ri-6mQ6YTCC5D1Do3Ez3255fJ7u3w7LhFuYUTTUSDzcN5E9wMK7RA4hskr29~K5BQ9xTnBH5c~aOhE8TOe5GVe3SM~PZtMfYpJgq~enAa94P6NC2cP0jRlJMRf6qOHZ2c-LTYeA__"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
+    "name": "동물농장.",
+    "title": "동물농장.",
+    "uris": [
+      "https://24tv.sbs.co.kr/wavve1/S150.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg2MjUxNTAsInBhdGgiOiIvUzE1MC5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjliNDBmYzEyLWUzNjEtNDcxYy05ZjQzLTZlMzYyMjU2NjAyMiIsImlhdCI6MTc5ODYxNzk1MH0.rQZPTP-jR68faO5yA3mVwsjD6ajtEK-tQhKEYJ-1x5g"
+    ]
+  },
+  {
+    "group": "생방송 TV",
+    "logo": "",
     "name": "KBSWorld.",
     "title": "KBSWorld.",
     "uris": [

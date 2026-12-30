@@ -46,6 +46,21 @@ KBS_SOURCES = (
         "name": "1박2일.",
         "kind": "kbs",
     },
+    {
+        "url": "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/nvod8",
+        "name": "역사저널 그날.",
+        "kind": "kbs",
+    },
+    {
+        "url": "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/nvod2",
+        "name": "태조 왕건.",
+        "kind": "kbs",
+    },
+    {
+        "url": "https://cfpwwwapi.kbs.co.kr/api/v1/landing/live/channel_code/nvod10",
+        "name": "어린이만화동산.",
+        "kind": "kbs",
+    },
 )
 ALL_SOURCES = SOURCES + KBS_SOURCES
 JSON_PATH = Path("koreatv.json")
@@ -164,10 +179,10 @@ def main() -> int:
                 )
             item = matches[0]
             uris = item.get("uris")
-            if not isinstance(uris, list) or not uris:
+            if not isinstance(uris, list):
                 raise RuntimeError(f"{source['name']!r} has no usable uris array")
-            if uris[0] != current_url:
-                item["uris"][0] = current_url
+            if not uris or uris[0] != current_url:
+                item["uris"] = [current_url]
                 changed.append(source["name"])
         except Exception as exc:
             failed[source["name"]] = str(exc)

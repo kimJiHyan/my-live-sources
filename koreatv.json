@@ -230,8 +230,10 @@
     "name": "테스트1.",
     "title": "테스트1.",
     "uris": [
-      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod8.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc4MDE0OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=NSdoi0xbJUab9FZgqX8feJYdfdVArylGcDU4SgMojPTivdlOe9A7N-nvREFk8IornRy53PCNdvQstDYL2ZbRk1jfUE6IDgaARSWbwGmm7c89H0~BGE6NFe3KZOhSgCp-jqefsOAY8jWw3GGnXZawEuP1qDf7YqJmL1g9dxUuaNuKp-AuBwRR9j85EemdIlE9e~hLpThueZaPbN31tSVtwpw-w8fv5m9poTXBm3otEJ6jFP35nK-OHqa~dbkx0WLQo~vwpsCyoE5t0iv0j6Lks4CQ3IkqPmFIZOVdAv~nEzW08P8O4xZ5sl6S50DRMs8XriMj4flm5mWQTWxRgJtNpg__","media_type":"TV","nid":"51100476133508"
-    ]
+      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod8.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc4MDE0OX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=NSdoi0xbJUab9FZgqX8feJYdfdVArylGcDU4SgMojPTivdlOe9A7N-nvREFk8IornRy53PCNdvQstDYL2ZbRk1jfUE6IDgaARSWbwGmm7c89H0~BGE6NFe3KZOhSgCp-jqefsOAY8jWw3GGnXZawEuP1qDf7YqJmL1g9dxUuaNuKp-AuBwRR9j85EemdIlE9e~hLpThueZaPbN31tSVtwpw-w8fv5m9poTXBm3otEJ6jFP35nK-OHqa~dbkx0WLQo~vwpsCyoE5t0iv0j6Lks4CQ3IkqPmFIZOVdAv~nEzW08P8O4xZ5sl6S50DRMs8XriMj4flm5mWQTWxRgJtNpg__"
+    ],
+    "media_type": "TV",
+    "nid": "51100476133508"
   },
   {
     "group": "생방송 TV",

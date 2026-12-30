@@ -34,6 +34,10 @@ SOURCES = (
         "url": "https://www.mbn.co.kr/player/mbnStreamAuth_new_live.mbn?vod_url=https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8",
         "name": "MBN.",
     },
+    {
+        "url": "http://www.hwado.net/webtv/catv/38_1_808CD608.php",
+        "name": "동물농장.",
+    },
 )
 KBS_SOURCES = (
     {

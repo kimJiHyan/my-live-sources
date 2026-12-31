@@ -66,7 +66,21 @@ KBS_SOURCES = (
         "kind": "kbs",
     },
 )
-ALL_SOURCES = SOURCES + KBS_SOURCES
+MANAGED_SOURCES = (
+    {
+        "url": "https://kdrama.ren/api/kbs.php",
+        "name": "KBS1.",
+        "key": "kbs1",
+        "kind": "managed",
+    },
+    {
+        "url": "https://kdrama.ren/api/kbs.php",
+        "name": "KBS2.",
+        "key": "kbs2",
+        "kind": "managed",
+    },
+)
+ALL_SOURCES = SOURCES + KBS_SOURCES + MANAGED_SOURCES
 JSON_PATH = Path("koreatv.json")
 USER_AGENT = (
     "Mozilla/5.0 (Linux; Android 10; K) "
@@ -137,12 +151,26 @@ def fetch_kbs_m3u8(source_url: str) -> str:
     return parsed
 
 
+def fetch_managed_m3u8(source: dict) -> str:
+    request = Request(source["url"], headers={"Accept": "application/json", "User-Agent": USER_AGENT})
+    with urlopen(request, timeout=30) as response:
+        payload = json.loads(response.read(100_000).decode("utf-8", "ignore"))
+    managed = payload.get("sources") or {}
+    entry = managed.get(source["key"]) or {}
+    parsed = as_m3u8(entry.get("url") or "")
+    if not parsed:
+        raise RuntimeError(f"managed source {source['key']!r} is empty or not an M3U8 URL")
+    return parsed
+
+
 def fetch_with_retries(source: dict) -> str:
     last_error = None
     for attempt in range(1, 4):
         try:
             if source.get("kind") == "kbs":
                 return fetch_kbs_m3u8(source["url"])
+            if source.get("kind") == "managed":
+                return fetch_managed_m3u8(source)
             return fetch_current_m3u8(source["url"])
         except Exception as exc:
             last_error = exc

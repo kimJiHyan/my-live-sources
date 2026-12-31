@@ -23,7 +23,7 @@
     "name": "SBS.",
     "title": "SBS.",
     "uris": [
-      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg3NTM5NjMsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImRiMWM3MmZkLWIzYTQtNGU0ZS1hZjJjLWE5ZDdjZTQyMDJkZSIsImlhdCI6MTc5ODc0Njc2M30.IlY2lrOugNXH_1Srj7mO6RsPafxjNMazc4UaBAGm_bc"
+      "https://tvlive.sbs.co.kr/sbsch6/sbsch61.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg3NTQxNTgsInBhdGgiOiIvc2JzY2g2MS5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6IjZjOTYyYzAyLWM1YzMtNDMxZC05YWFlLWJlNzRhODhlZDJjMSIsImlhdCI6MTc5ODc0Njk1OH0.VpINNbhjrXisEralJUFyof5S8AHNgtBCLQNb12PNfpc"
     ]
   },
   {
@@ -59,7 +59,7 @@
     "name": "MBN.",
     "title": "MBN.",
     "uris": [
-      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgzMzE2M30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=aFIUgSKiFegFTnEj6a6bGWUEBfNHSr3RsTW-VDzyCLRAMd-gX7BgHHGETBu49DybdWHrfwMc~5WL7op9oM7WWdyeS7NFViCXUqAG62m6VObBI1lm9EdZOBdrvTG9jNY8lfCUG5ws-zQ4SvaLKL-brbIL8h3DuNQT3XyjnAwCROc_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
+      "https://hls-live.mbn.co.kr/mbn-on-air/600k/playlist.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cCo6Ly9obHMtbGl2ZS5tYm4uY28ua3IvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODgzMzM1N30sIklwQWRkcmVzcyI6eyJBV1M6U291cmNlSXAiOiIwLjAuMC4wLzAifX19XX0_&Signature=W7A66mXMGFLpmCnlyIt4hhTgUEs9J~SM8VC~O~tpV2WCRfsEslj6IHwYbm3NNHawZcJX4AWUY~hUJNDuVoigPpbSK0GTFIEMtz0owzxKqypwOQvgL1yvEV6wKsFScbRCCq4L2EP57LCCwmqEpU859n2EGtYc1bOVq8Ip-DjLOQA_&Key-Pair-Id=pub_hls-live.mbn.co.kr"
     ]
   },
   {
@@ -149,7 +149,7 @@
     "name": "인간극장.",
     "title": "인간극장.",
     "uris": [
-      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod9.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTU2M319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=hK-hfAsd~MU54KSRlSAeaXfGWLf3mNTEQDdFU2ePn02gOSUg6-n8-ZsXweuzUuWwNhsHrQWulo69IGc6l5lces1kWhrxcAlKUDdV8Rt9okM4BvrdFG-TuI65BMhA4G5dO3SmU-TyRQG-N3~GN1I~gsg2hZhAySpuS7fXmDcYMpvnFoEwcLWRbtYJq9K484CFDg87R7q29995Wu87wpjRIUELW7PStbdRdn3dyNLCXNTPU7qbJxCWBmP9sO3BqlApuFjcFCqQsSmfhaDFOTh2lsI1cTHwYGGsXqovp8yKR~-ssXUoUtcZPrL9Yl3cpAY8FUUHKhDtfW9Pg6N9cauSbQ__"
+      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod9.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTcxM319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=HMCSUk7YS76l69gIiobQJblpbF3ZO8KLYszP2efE5MOtqEZFihESScQTELNJgs754UmWANXTJAU44gRINj~IelB2iJwizCocD69TjrzK5011X2w-C9R27Q07azcyWfZQnInN5waBSDyhM2yNhps~gjY-TIlFz~TxsYmZ-V1HHJlQZ1RIEdz3k1V2VlDVUCcu4dTEcsNCRjpTjoW6-MQzmnN~YK3wwUFVmPqVnLxA7ui51x5Ai4Ue-JzpbXKMhaT3l9t-rYsK479ufUMAi3Cnn~j3sdGPed9XUnTVWx5IWRofHznnfn5pr4idQYzONAfGBr1YNaB2i3aWeSr4tFdQ9g__"
     ]
   },
   {
@@ -194,7 +194,7 @@
     "name": "1박2일.",
     "title": "1박2일.",
     "uris": [
-      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod6.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTU2M319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=hK-hfAsd~MU54KSRlSAeaXfGWLf3mNTEQDdFU2ePn02gOSUg6-n8-ZsXweuzUuWwNhsHrQWulo69IGc6l5lces1kWhrxcAlKUDdV8Rt9okM4BvrdFG-TuI65BMhA4G5dO3SmU-TyRQG-N3~GN1I~gsg2hZhAySpuS7fXmDcYMpvnFoEwcLWRbtYJq9K484CFDg87R7q29995Wu87wpjRIUELW7PStbdRdn3dyNLCXNTPU7qbJxCWBmP9sO3BqlApuFjcFCqQsSmfhaDFOTh2lsI1cTHwYGGsXqovp8yKR~-ssXUoUtcZPrL9Yl3cpAY8FUUHKhDtfW9Pg6N9cauSbQ__"
+      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod6.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTcwNH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=Us2nFmkzd3jQwumUowcykphNkko1WSDtTwHNRUJiHM7Q7zDb-2-TqssOw3OBJvk8kiRFmyXDppb1yIfprKzaN~DhVRkw3M1PIDnKPF-05n9ZuIFOQ-5aq9eK0XoVjvitzIK6sRuyIOFGiEUw2R7ty7Bjsy4Z8z-TrQY08a5s1ivu5CkCgUd5qYg0J7m38OYVrullsEhUvsc6mB88ngDP8AMzTqTZLfZ05BKvHdccd3-f6xTyAjwT1eo2qYWCR4Tm43GsR~L5xZYYwlc9H20GWfrrc9svsobIE631bVFRyWcgJNeoucPJ-JEZ99AKqXmocWiz05eFkLk9gsTniJDvyA__"
     ]
   },
   {
@@ -212,7 +212,7 @@
     "name": "역사저널 그날.",
     "title": "역사저널 그날.",
     "uris": [
-      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod8.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTU2M319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=hK-hfAsd~MU54KSRlSAeaXfGWLf3mNTEQDdFU2ePn02gOSUg6-n8-ZsXweuzUuWwNhsHrQWulo69IGc6l5lces1kWhrxcAlKUDdV8Rt9okM4BvrdFG-TuI65BMhA4G5dO3SmU-TyRQG-N3~GN1I~gsg2hZhAySpuS7fXmDcYMpvnFoEwcLWRbtYJq9K484CFDg87R7q29995Wu87wpjRIUELW7PStbdRdn3dyNLCXNTPU7qbJxCWBmP9sO3BqlApuFjcFCqQsSmfhaDFOTh2lsI1cTHwYGGsXqovp8yKR~-ssXUoUtcZPrL9Yl3cpAY8FUUHKhDtfW9Pg6N9cauSbQ__"
+      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod8.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTcxMn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=FK4VvqXMMkVb9Nq1HyuT4Mb6YSC83Pp1hWUJDCfGwCpUzc0Qm8Q4cgG26pH2qDKi58CSMwrzTC6fiw7oU1fx9-V~gZY~0LEhu9mHRaQEjoTbIZhaRUcN-TLQ1pXq2aX2O1Pof3ow25iADA5GcLMHYrGHslMcy~xE~3Sf-~efhtatNvdPFR3IJsV3yfeNmDuM4B0WIwItd1tWVdD2PBKHQzhqCE4YXeuUfN1m2nw5fWoY2mC59hLX6~07b0GDMUtW~-acs84XTVcyatxwTIjLFQRThbGRLj3nEImbfXc8J6EIBJ62GP7aZdPs4G2htiexC8sQ9Qt89P1lVmGHYIq6Lg__"
     ]
   },
   {
@@ -221,7 +221,7 @@
     "name": "태조 왕건.",
     "title": "태조 왕건.",
     "uris": [
-      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTU0MH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=mhplP9tEMAmuIsXzN1HuEzqZV9Li8f4La1yfdHJqVMjXf2lgfAYZhX~4istDDBaDtds~QqPJbbOmn~0jlfClUjLCGdBQ~a~3uSfdix7hmI93Xe6Usm8eYMjGM787EYfnFGyD8EzHtGxlKtM5mKdUKYuCxynw9sBaNWJobcIG~tPMsIcbVXmTntSjnlnKu9kMOXf7ktQrniNc30GfSx2YdBL5GLn9DLxlxFiJguN-prMYK9vlBBHIsCrREZiQsih4YDMf3HrwkvvVVhhj3LgOxJ9X~Valp1PtDf3Cfr0UYLb2~4Qanq-6RnKDS4MP~telthhAwG4XtxBuqlcMFx3KZA__"
+      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTcwOH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=hhmE9shXrijY4UrDB52QgQHXRAPrNRjXL3mB28PSJ2mQgv5e8jxBEovHyMZsCosiNDYjCRId04MQ-q~Yan0yNH9AitNnnRMAGDwd8gNigpsaKu6ZM9gDquz876OrckxXchYty4jvtLtY~Ifw1wxehJYuVnrBFwSI3BlnZVPEaPu6gSEkbUxeCqrLkAGctb7zrUq5ZsCjeSXbmjw4HO82dbE8ziDPsoYatcwzDQkE1dI6JVMKD0HLFXD6lEPVHnfMeUPzEbctu6Yqh854GW9LV98oGcWi3sEyBCFGdi2osWzimB3Yh4vt2iJ6scBPCBYvlYzunKaQK6aD9-nODYZwnw__"
     ]
   },
   {
@@ -230,7 +230,7 @@
     "name": "어린이만화동산.",
     "title": "어린이만화동산.",
     "uris": [
-      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod10.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTUyNX19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=LCPVOYb053DRtRbSg8igH8k1GyO3GMkfJzEudScXqP9qyhHg8ITEnrdA2V9YOsX6RbfxpJXPj8-RJBWLC-7FyB9KWy~AedqExytu~g6avL9WmE65EFqBU2jg4tQUS7WuEr7XeHxCAcWc0L5bEDv8nQTVHXLbUfVtMVImvq-nodlkOjP4XtEsxNJYPsl7j6nrbA5KZUCp5z4JnwGk-jIx7wv62764zD4aUjs~bJO-VcInz~nlaINVKGgS0trFYLqhMqz6XJ4guoP3~MlTwQHJ4~Vm4TteFI9K4ynmEHvVbGOeRlkD24Oha4Fm~d7rIPOraG~8ku4oQnfgjZjfk-9PGA__"
+      "https://kbsnvod.gscdn.kbs.co.kr/playlists/nvod10.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9rYnNudm9kLmdzY2RuLmticy5jby5rci9wbGF5bGlzdHMvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkxOTc1N319fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=ku47lZxBxci9ts-5gdl2DLD0RF0B0vSgQRAbqnBjY-MsV278CUDNUUf4P6WxQmCn0TGwrrgqSNCMNKcxBsUGZTBgr7cur9PJH63FmjPiWeTqC5xON~tnI9FToG7miEBAfX11US6uO-~fLtBtu5fRUawQ6MdA8KnFJ-rNewy4lrRN3295koPsxRSv1qFbEKqChAB1afK6~5O4iQJf8oB1IwtSUBwlyAMHYNGOTvQJVIVwyVInC7-CA5tWYziXxcSxCrsYwJasOsa7JYkP8AE~LVNDHpwUeTgNTX42U0SD4LHUCsSAOtXkOJSmOhtrV4G5mbxJVdYspHE8pHNPwvDj7g__"
     ]
   },
   {
@@ -239,7 +239,7 @@
     "name": "동물농장.",
     "title": "동물농장.",
     "uris": [
-      "https://24tv.sbs.co.kr/wavve1/S150.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg3NTM5NjMsInBhdGgiOiIvUzE1MC5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImU5YTFiZTRkLWRkN2MtNDI5Ny05NjEwLWRmNzM0ODlkZjI3OSIsImlhdCI6MTc5ODc0Njc2M30.LinlW4ClQQgKeu5zfVm8fs774twIwEROcLQ5bND7ipM"
+      "https://24tv.sbs.co.kr/wavve1/S150.stream/playlist.m3u8?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3OTg3NTQxNTgsInBhdGgiOiIvUzE1MC5zdHJlYW0iLCJkdXJhdGlvbiI6LTEsInVubyI6ImNjNWEwZjAzLWExMTctNDkyZS04NzM1LTc3ODg2NTBiZDE3MyIsImlhdCI6MTc5ODc0Njk1OH0.rQMdVm1Dsl5S3bqsPoQ8cFwwb5JpdtxyZuKCubdesXU"
     ]
   },
   {

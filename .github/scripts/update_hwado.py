@@ -79,6 +79,12 @@ MANAGED_SOURCES = (
         "key": "kbs2",
         "kind": "managed",
     },
+    {
+        "url": "https://kdrama.ren/api/kbs.php",
+        "name": "YTN.",
+        "key": "ytn",
+        "kind": "managed",
+    },
 )
 ALL_SOURCES = SOURCES + KBS_SOURCES + MANAGED_SOURCES
 JSON_PATH = Path("koreatv.json")
